@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the specific archived release."
+type: software
+title: "Ancient Greek Verb Lab"
+authors:
+  - family-names: "Tzortzakakis"
+    given-names: "Ioannis"
+abstract: "Educational application for Ancient Greek verb morphology, conjugation, form recognition and practice, including a school-text corpus index."
+repository-code: "https://github.com/itzortzak/Ancient-Greek-Verb-Lab"
+keywords:
+  - "Ancient Greek"
+  - "morphology"
+  - "language education"
