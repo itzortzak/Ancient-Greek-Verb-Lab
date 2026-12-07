@@ -17,6 +17,16 @@
     'data/app_bundle_packed_04.js'
   ];
 
+  const startupPanel = document.getElementById('startupPanel');
+  const startupStatus = document.getElementById('startupStatus');
+  const mainContent = document.getElementById('mainContent');
+  const retry = document.getElementById('startupRetry');
+  if (retry) retry.addEventListener('click', () => window.location.reload());
+
+  function setStartupStatus(message) {
+    if (startupStatus) startupStatus.textContent = message;
+  }
+
   function loadScript(src) {
     return new Promise((resolve, reject) => {
       const script = document.createElement('script');
@@ -76,6 +86,9 @@
   function showFatal(error) {
     console.error(error);
     const message = error?.message || String(error);
+    setStartupStatus('Η εφαρμογή δεν μπόρεσε να ξεκινήσει. ' + message);
+    if (retry) retry.hidden = false;
+    if (mainContent) mainContent.setAttribute('aria-busy', 'false');
     const status = document.getElementById('analyzeStatus');
     if (status) status.textContent = message;
     const target = document.getElementById('analyzeResults') || document.body;
@@ -83,7 +96,12 @@
   }
 
   try {
-    const corpusParts = await loadParts('SCHOOL_CORPUS_PACKED_PARTS', corpusFiles);
+    setStartupStatus('Φόρτωση και έλεγχος του σχολικού σώματος και της εφαρμογής…');
+    // These two groups use independent globals. Preserve order within each group.
+    const [corpusParts, appParts] = await Promise.all([
+      loadParts('SCHOOL_CORPUS_PACKED_PARTS', corpusFiles),
+      loadParts('AGVL_APP_PACKED_PARTS', appFiles)
+    ]);
     const corpusBytes = await gunzipBase64(corpusParts, 'σχολικού σώματος');
     await verify(corpusBytes, manifest.corpusSha256, 'το σχολικό σώμα');
     const corpus = JSON.parse(new TextDecoder().decode(corpusBytes));
@@ -92,14 +110,19 @@
     }
     manifest.tokens = corpus;
 
-    const appParts = await loadParts('AGVL_APP_PACKED_PARTS', appFiles);
     const appBytes = await gunzipBase64(appParts, 'εφαρμογής');
     await verify(appBytes, manifest.appSourceSha256, 'την εφαρμογή');
+    setStartupStatus('Προετοιμασία των μορφολογικών δεικτών…');
     const source = new TextDecoder().decode(appBytes);
     (0, eval)(`${source}\n//# sourceURL=agvl-school-app.js`);
 
     delete window.AGVL_APP_PACKED_PARTS;
     delete window.SCHOOL_CORPUS_PACKED_PARTS;
+    if (mainContent) {
+      mainContent.removeAttribute('inert');
+      mainContent.setAttribute('aria-busy', 'false');
+    }
+    if (startupPanel) startupPanel.hidden = true;
   } catch (error) {
     showFatal(error);
   }
