@@ -461,3 +461,17 @@ button.secondary-btn {
 .search-assist :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 #searchAssistStatus:empty { display: none; }
 @media print { .search-assist { display: none !important; } }
+
+/* Comparison snapshots are read-only and use the existing paradigm styles. */
+.verb-compare { padding: clamp(.85rem, 2vw, 1.5rem); margin-block: 1.25rem; }
+.verb-compare[hidden] { display: none !important; }
+.verb-compare-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+.verb-compare-actions a { padding: .5rem; text-decoration: underline; }
+.verb-compare-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+.verb-compare-column { min-width: 0; overflow-wrap: anywhere; border: 1px solid var(--line); padding: .75rem; border-radius: .75rem; }
+.verb-compare-column > h3 { margin-top: 0; }
+.verb-compare-column .table-wrap { max-width: 100%; }
+.verb-compare-column .data-table { min-width: 360px; }
+.verb-compare :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (max-width: 820px) { .verb-compare-grid { grid-template-columns: minmax(0,1fr); } }
+@media print { .verb-compare { display: none !important; } }
