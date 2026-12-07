@@ -63,6 +63,32 @@
             <input id="analyzeInput" type="search" autocomplete="off" spellcheck="false" placeholder="π.χ. κατιδών, ἐποιήσαντο, λελυμένος">
             <button id="analyzeBtn" type="button">Αναγνώριση</button>
           </div>
+          <div id="searchAssist" class="search-assist" hidden>
+            <div class="search-assist-actions">
+              <button type="button" class="text-chip" id="clearAnalyzeInput">Καθαρισμός</button>
+              <button type="button" class="text-chip" id="saveSearchBtn">Αποθήκευση τύπου</button>
+            </div>
+            <div id="schoolSuggestions" hidden>
+              <p class="search-assist-label" id="schoolSuggestionsLabel">Αντιστοιχίσεις σχολικού ευρετηρίου</p>
+              <div id="schoolSuggestionList" class="search-assist-chips" aria-labelledby="schoolSuggestionsLabel"></div>
+              <small>Κανονικοποιημένες γραφές, όχι επιβεβαιωμένες μορφολογικές αναλύσεις.</small>
+            </div>
+            <details id="polytonicKeyboard">
+              <summary>Βοηθητικό πολυτονικό πληκτρολόγιο</summary>
+              <p>Πρόσθεσε χαρακτήρες στη θέση του δρομέα ή στο επιλεγμένο κείμενο.</p>
+              <div id="polytonicKeys" class="search-assist-chips"></div>
+            </details>
+            <details id="recentSearches">
+              <summary>Πρόσφατες αναζητήσεις</summary>
+              <div id="recentSearchList" class="search-assist-chips"></div>
+              <button id="clearRecentSearches" type="button" class="text-chip">Διαγραφή ιστορικού</button>
+            </details>
+            <details id="savedSearches">
+              <summary>Αποθηκευμένοι τύποι</summary>
+              <div id="savedSearchList" class="search-assist-chips"></div>
+            </details>
+            <p id="searchAssistStatus" class="minor-note" role="status" aria-live="polite"></p>
+          </div>
           <div class="example-row" aria-label="Παραδείγματα">
             <button class="text-chip analyze-example" type="button" data-form="ἔλαβον">ἔλαβον</button>
             <button class="text-chip analyze-example" type="button" data-form="εἴη">εἴη</button>
@@ -250,6 +276,7 @@
   <script src="data/school_corpus_manifest.js"></script>
   <script src="data/school_corpus_packed_01.js"></script>
   <script src="data/school_corpus_packed_02.js"></script>
+  <script src="search-assist.js" defer></script>
   <script src="viewer.js"></script>
 <details class="app-citation"><summary>Σχετικά με την εφαρμογή · Παραπομπή</summary>
   <p>Ιωάννης Κ. Τζωρτζακάκης · Έκδοση 7</p>
