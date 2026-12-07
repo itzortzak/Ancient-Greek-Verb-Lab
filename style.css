@@ -479,3 +479,12 @@ button.secondary-btn {
 .verb-compare-controls { padding: .8rem; margin-block: .75rem; }
 .verb-compare-controls[hidden] { display: none !important; }
 @media print { .verb-compare-controls { display: none !important; } }
+
+/* Guided sessions remain independent of the legacy classroom game. */
+.guided-practice { margin-block: 1.25rem; padding: clamp(.85rem, 2vw, 1.5rem); }
+.guided-practice[hidden], .guided-practice [hidden] { display: none !important; }
+.guided-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; margin-block: .65rem; }
+#guidedAnswer { flex: 1 1 12rem; min-width: 0; border: 1px solid var(--line); border-radius: .5rem; padding: .65rem; font-family: var(--greek-font); font-size: 1.2rem; }
+.guided-practice :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+#guidedResults { overflow-wrap: anywhere; }
+@media (max-width: 520px) { .guided-actions > button { flex: 1 1 9rem; } }
