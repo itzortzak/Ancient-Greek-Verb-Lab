@@ -445,3 +445,19 @@ button.secondary-btn {
 #startupPanel[hidden], #startupRetry[hidden] { display: none !important; }
 #startupPanel .card { padding: 1rem; }
 #startupStatus { margin: 0 0 .75rem; overflow-wrap: anywhere; }
+
+/* Search assistance is optional and does not replace morphology results. */
+.search-assist { display: grid; gap: .65rem; min-width: 0; }
+.search-assist[hidden], .search-assist [hidden] { display: none !important; }
+.search-assist-actions, .search-assist-chips { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.search-assist details { border: 1px solid var(--line); border-radius: .65rem; padding: .5rem .7rem; }
+.search-assist summary { cursor: pointer; font-weight: 650; min-height: 28px; }
+.search-assist details[open] summary { margin-bottom: .5rem; }
+.search-assist-label { font-weight: 650; margin: .25rem 0; }
+.search-assist small { display: block; margin-top: .35rem; }
+.search-assist .text-chip { min-height: 36px; overflow-wrap: anywhere; max-width: 100%; }
+#polytonicKeys .text-chip { min-width: 38px; min-height: 38px; font-size: 1.15rem; }
+.saved-search-item { display: inline-flex; gap: .15rem; max-width: 100%; }
+.search-assist :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+#searchAssistStatus:empty { display: none; }
+@media print { .search-assist { display: none !important; } }
