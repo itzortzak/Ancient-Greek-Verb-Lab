@@ -19,6 +19,10 @@ try {
   assert.equal(await page.locator('#mainContent').getAttribute('inert'), null, await page.locator('#startupStatus').innerText());
   assert.equal(await page.locator('#startupPanel').getAttribute('hidden'), '');
   console.log(engine + ' initial startup: ' + (Date.now() - started) + ' ms (CI only)');
+  const resources = await page.evaluate(() => performance.getEntriesByType('resource')
+    .filter(r => new URL(r.name).origin === location.origin && new URL(r.name).pathname.endsWith('.js'))
+    .map(r => ({ path: new URL(r.name).pathname, decodedBytes: r.decodedBodySize, transferredBytes: r.transferSize, durationMs: Math.round(r.duration) })));
+  console.log('Initial JavaScript resource timing (CI, cache-dependent):', JSON.stringify(resources));
   for (const form of ['ἔλαβον', 'ελαβον']) {
     await page.locator('#analyzeInput').fill(form);
     await page.locator('#analyzeBtn').click();
