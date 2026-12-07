@@ -78,6 +78,14 @@ try {
     const card = document.querySelector('#gameCard');
     return card && card.textContent.trim().length > 0 && !card.textContent.includes('Επίλεξε ρυθμίσεις και πάτησε');
   }, {}, { timeout: 30000 });
+  for (const type of ['recognize','produce']) {
+    await page.locator('#gameTypeSelect').selectOption(type);
+    await page.locator('#newQuestionBtn').click();
+    await page.locator('#gameCard .choice-btn').first().waitFor({ state: 'visible', timeout: 30000 });
+    const choices = await page.locator('#gameCard .choice-btn').allTextContents();
+    assert.equal(choices.length, 4);
+    assert.equal(new Set(choices).size, 4);
+  }
   await page.locator('#guidedPractice').waitFor({ state: 'visible' });
   await page.locator('#guidedCount').selectOption('10');
   await page.locator('#guidedTense').selectOption('present');
