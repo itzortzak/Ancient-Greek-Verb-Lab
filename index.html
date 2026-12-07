@@ -160,6 +160,28 @@
       <div id="paradigmStatus" class="minor-note standalone-status" role="status" aria-live="polite"></div>
       <section id="finiteSection"></section>
       <section id="nonFiniteSection"></section>
+
+      <section class="card verb-compare" id="verbCompare" aria-labelledby="verbCompareHeading" hidden>
+        <h2 id="verbCompareHeading">Συγκριτική μελέτη δύο ρημάτων</h2>
+        <p>Επίλεξε ένα λήμμα από τον κατάλογο και καταχώρισέ το στην πρώτη στήλη. Στη συνέχεια επίλεξε δεύτερο λήμμα και καταχώρισέ το στη δεύτερη. Κάθε στήλη διατηρεί τους πίνακες που εμφανίζονταν κατά την καταχώριση, μαζί με τις αντίστοιχες ρυθμίσεις.</p>
+        <div class="verb-compare-actions">
+          <button type="button" class="secondary-btn" id="compareCaptureA">Καταχώριση στην Α</button>
+          <button type="button" class="secondary-btn" id="compareCaptureB">Καταχώριση στη Β</button>
+          <button type="button" class="secondary-btn" id="compareClear">Εκκαθάριση σύγκρισης</button>
+          <a href="#verbCompareGrid">Μετάβαση στους πίνακες σύγκρισης</a>
+        </div>
+        <p id="compareStatus" role="status" aria-live="polite"></p>
+        <div id="verbCompareGrid" class="verb-compare-grid" tabindex="-1">
+          <article class="verb-compare-column" aria-labelledby="compareHeadingA">
+            <h3 id="compareHeadingA">Α — Πρώτο ρήμα</h3>
+            <div id="compareContentA">Δεν έχει καταχωριστεί λήμμα.</div>
+          </article>
+          <article class="verb-compare-column" aria-labelledby="compareHeadingB">
+            <h3 id="compareHeadingB">Β — Δεύτερο ρήμα</h3>
+            <div id="compareContentB">Δεν έχει καταχωριστεί λήμμα.</div>
+          </article>
+        </div>
+      </section>
     </section>
 
     <section class="tab-panel" id="gameTab" aria-labelledby="gameHeading">
@@ -277,6 +299,7 @@
   <script src="data/school_corpus_packed_01.js" defer></script>
   <script src="data/school_corpus_packed_02.js" defer></script>
   <script src="search-assist.js" defer></script>
+  <script src="verb-compare.js" defer></script>
   <script src="viewer.js" defer></script>
 <details class="app-citation"><summary>Σχετικά με την εφαρμογή · Παραπομπή</summary>
   <p>Ιωάννης Κ. Τζωρτζακάκης · Έκδοση 7</p>
