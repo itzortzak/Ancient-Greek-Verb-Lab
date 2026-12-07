@@ -157,13 +157,7 @@
         </div>
       </section>
 
-      <div id="paradigmStatus" class="minor-note standalone-status" role="status" aria-live="polite"></div>
-      <section id="finiteSection"></section>
-      <section id="nonFiniteSection"></section>
-
-      <section class="card verb-compare" id="verbCompare" aria-labelledby="verbCompareHeading" hidden>
-        <h2 id="verbCompareHeading">Συγκριτική μελέτη δύο ρημάτων</h2>
-        <p>Επίλεξε ένα λήμμα από τον κατάλογο και καταχώρισέ το στην πρώτη στήλη. Στη συνέχεια επίλεξε δεύτερο λήμμα και καταχώρισέ το στη δεύτερη. Κάθε στήλη διατηρεί τους πίνακες που εμφανίζονταν κατά την καταχώριση, μαζί με τις αντίστοιχες ρυθμίσεις.</p>
+      <section class="card verb-compare-controls" id="compareControls" aria-label="Εργαλεία σύγκρισης" hidden>
         <div class="verb-compare-actions">
           <button type="button" class="secondary-btn" id="compareCaptureA">Καταχώριση στην Α</button>
           <button type="button" class="secondary-btn" id="compareCaptureB">Καταχώριση στη Β</button>
@@ -171,6 +165,16 @@
           <a href="#verbCompareGrid">Μετάβαση στους πίνακες σύγκρισης</a>
         </div>
         <p id="compareStatus" role="status" aria-live="polite"></p>
+      </section>
+
+      <div id="paradigmStatus" class="minor-note standalone-status" role="status" aria-live="polite"></div>
+      <section id="finiteSection"></section>
+      <section id="nonFiniteSection"></section>
+
+      <section class="card verb-compare" id="verbCompare" aria-labelledby="verbCompareHeading" hidden>
+        <h2 id="verbCompareHeading">Συγκριτική μελέτη δύο ρημάτων</h2>
+        <p>Επίλεξε ένα λήμμα από τον κατάλογο και καταχώρισέ το στην πρώτη στήλη. Στη συνέχεια επίλεξε δεύτερο λήμμα και καταχώρισέ το στη δεύτερη. Κάθε στήλη διατηρεί τους πίνακες που εμφανίζονταν κατά την καταχώριση, μαζί με τις αντίστοιχες ρυθμίσεις.</p>
+        <p><a href="#lemmaSelect">Επιστροφή στην επιλογή λήμματος</a></p>
         <div id="verbCompareGrid" class="verb-compare-grid" tabindex="-1">
           <article class="verb-compare-column" aria-labelledby="compareHeadingA">
             <h3 id="compareHeadingA">Α — Πρώτο ρήμα</h3>
