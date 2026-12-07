@@ -30,6 +30,9 @@ jobs:
           set -o pipefail
           node scripts/validate-release.mjs 2>&1 | tee validation.log
 
+      - name: Validate question integrity fixtures
+        run: node scripts/question-integrity.test.mjs
+
       - name: Upload validation report
         if: always()
         uses: actions/upload-artifact@v4
