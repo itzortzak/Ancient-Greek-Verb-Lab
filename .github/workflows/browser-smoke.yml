@@ -4,10 +4,13 @@ on:
   pull_request:
   push:
     branches:
-      - upgrade/verb-lab-startup
       - agent/school-corpus-full-paradigms
       - main
   workflow_dispatch:
+
+concurrency:
+  group: agvl-browser-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
