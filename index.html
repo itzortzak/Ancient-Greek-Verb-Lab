@@ -253,6 +253,26 @@
           <div class="empty-state">Επίλεξε ρυθμίσεις και πάτησε «Νέα κάρτα».</div>
         </div>
       </section>
+      <section class="card guided-practice" id="guidedPractice" aria-labelledby="guidedPracticeHeading" hidden>
+        <h2 id="guidedPracticeHeading">Στοχευμένη γραμματική εξάσκηση</h2>
+        <p>Παραγωγή ρηματικών τύπων από τα υπάρχοντα σχολικά παραδείγματα. Η αξιολόγηση αφορά τις καταχωρισμένες γραφές, όχι την εξαντλητική αποδοχή όλων των δυνατών τύπων.</p>
+        <div class="filter-grid">
+          <label class="field-group"><span>Ερωτήσεις</span><select id="guidedCount"><option>10</option><option>20</option><option>30</option></select></label>
+          <label class="field-group"><span>Χρόνος</span><select id="guidedTense"><option value="all">Όλοι</option><option value="present">Ενεστώτας</option><option value="imperfect">Παρατατικός</option><option value="future">Μέλλοντας</option><option value="aorist">Αόριστος</option><option value="perfect">Παρακείμενος</option><option value="pluperfect">Υπερσυντέλικος</option><option value="future perfect">Συντελεσμένος μέλλοντας</option></select></label>
+          <label class="field-group"><span>Φωνή</span><select id="guidedVoice"><option value="all">Όλες</option><option value="active">Ενεργητική</option><option value="middle">Μέση</option><option value="passive">Παθητική</option><option value="middle/passive">Μέση / Παθητική</option></select></label>
+          <label class="field-group"><span>Έγκλιση ή είδος τύπου</span><select id="guidedMood"><option value="all">Όλα</option><option value="indicative">Οριστική</option><option value="subjunctive">Υποτακτική</option><option value="optative">Ευκτική</option><option value="imperative">Προστακτική</option><option value="infinitive">Απαρέμφατο</option><option value="participle">Μετοχή</option></select></label>
+          <label class="field-group"><span>Ορθογραφία</span><select id="guidedStrict"><option value="loose">Ανοχή στα διακριτικά</option><option value="strict">Ακριβής πολυτονική γραφή</option></select></label>
+        </div>
+        <p class="minor-note">Η σχολική πηγή επιλέγεται από το φίλτρο «Πηγή» της εξάσκησης παραπάνω.</p>
+        <div class="guided-actions"><button type="button" id="guidedStart">Έναρξη συνεδρίας</button><button type="button" class="secondary-btn" id="guidedWorksheet" disabled>Λήψη φύλλου εργασίας</button><button type="button" class="secondary-btn" id="guidedReview" disabled>Επανάληψη λαθών</button></div>
+        <p id="guidedStatus" role="status" aria-live="polite"></p>
+        <div id="guidedQuestion" hidden>
+          <h3 id="guidedPrompt"></h3>
+          <form id="guidedAnswerForm"><label for="guidedAnswer">Απάντηση</label><div class="guided-actions"><input type="text" id="guidedAnswer" autocomplete="off" spellcheck="false"><button type="submit" id="guidedCheck">Έλεγχος</button><button type="button" class="secondary-btn" id="guidedReveal">Εμφάνιση απάντησης</button><button type="button" class="secondary-btn" id="guidedNext" disabled>Επόμενη</button></div></form>
+          <p id="guidedFeedback" role="status" aria-live="polite"></p>
+        </div>
+        <div id="guidedResults" hidden></div>
+      </section>
     </section>
 
     <section class="tab-panel" id="infoTab" aria-labelledby="infoHeading">
@@ -304,6 +324,7 @@
   <script src="data/school_corpus_packed_02.js" defer></script>
   <script src="search-assist.js" defer></script>
   <script src="verb-compare.js" defer></script>
+  <script src="guided-practice.js" defer></script>
   <script src="viewer.js" defer></script>
 <details class="app-citation"><summary>Σχετικά με την εφαρμογή · Παραπομπή</summary>
   <p>Ιωάννης Κ. Τζωρτζακάκης · Έκδοση 7</p>
