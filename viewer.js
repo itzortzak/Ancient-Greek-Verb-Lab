@@ -120,6 +120,30 @@
     const original = source.trimEnd();
     if (!original.endsWith(ending)) throw new Error('Μη αναμενόμενη δομή του σχολικού κώδικα.');
     const bridge = `
+  const integrity = window.AGVLQuestionIntegrity?.create({
+    entries: lemma => gameEntriesForLemma(lemma, 'complete'),
+    alternatives: value => expandAlternativeForms(value).map(displayForm),
+    display: displayForm,
+    label: labelFor,
+    descriptor: descriptorFor,
+    lemmaLabel: getDisplayLemma,
+    shuffle,
+    booksFor: lemma => [...(schoolLemmaData.get(lemma)?.books.keys() || [])],
+    allBooks: () => (schoolCorpus.books || []).map(book => resolveCorpusBookId(book.id)),
+    bookLabel: shortBookLabel
+  });
+  if (!integrity) throw new Error('Λείπει ο έλεγχος μοναδικότητας απαντήσεων.');
+  buildRecognizeQuestion = integrity.recognize;
+  buildProduceQuestion = integrity.produce;
+  buildSourceQuestion = integrity.source;
+  const originalRenderGameQuestion = renderGameQuestion;
+  renderGameQuestion = function (question) {
+    if (!question) {
+      gameState.currentQuestion = null;
+      gameState.answered = true;
+    }
+    return originalRenderGameQuestion(question);
+  };
   window.AGVLGuidedPractice?.attach({
     lemmas: () => schoolLemmaList.slice(),
     appearsInBook: (lemma, book) => book === 'all' || lemmaAppearsInBook(lemma, book),
