@@ -45,7 +45,7 @@
     settings.className = 'minor-note';
     settings.textContent = ['showDualToggle', 'hideEmptyToggle', 'schoolFormsToggle'].map(id => {
       const field = byId(id);
-      return field ? field.closest('label').textContent.trim() + ': ' + (field.checked ? 'Ναι' : 'Όχι') : '';
+      return field ? (field.closest('label')?.textContent || id).trim() + ': ' + (field.checked ? 'Ναι' : 'Όχι') : '';
     }).filter(Boolean).join(' · ');
     fragment.append(settings);
     for (const source of sources) {
@@ -75,6 +75,7 @@
   function ready() {
     if (main.hasAttribute('inert')) return false;
     panel.hidden = false;
+    byId('compareControls').hidden = false;
     return true;
   }
   if (!ready()) {
