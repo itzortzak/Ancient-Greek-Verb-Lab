@@ -23,6 +23,21 @@ try {
     .filter(r => new URL(r.name).origin === location.origin && new URL(r.name).pathname.endsWith('.js'))
     .map(r => ({ path: new URL(r.name).pathname, decodedBytes: r.decodedBodySize, transferredBytes: r.transferSize, durationMs: Math.round(r.duration) })));
   console.log('Initial JavaScript resource timing (CI, cache-dependent):', JSON.stringify(resources));
+  await page.locator('#displaySettings summary').click();
+  await page.locator('#displayTextSize').selectOption('xlarge');
+  assert.equal(await page.locator('html').getAttribute('data-text-size'),'xlarge');
+  await page.locator('#displayContrast').check();
+  await page.locator('#displayClassroom').check();
+  assert.ok(await page.locator('html').evaluate(el=>el.classList.contains('high-contrast') && el.classList.contains('classroom-view')));
+  await page.reload({waitUntil:'domcontentloaded',timeout:120000});
+  await page.locator('#mainContent:not([inert])').waitFor({state:'visible',timeout:120000});
+  assert.equal(await page.locator('html').getAttribute('data-text-size'),'xlarge');
+  assert.ok(await page.locator('html').evaluate(el=>el.classList.contains('high-contrast') && el.classList.contains('classroom-view')));
+  await page.locator('#displaySettings summary').click();
+  await page.locator('#displayReset').click();
+  assert.equal(await page.locator('html').getAttribute('data-text-size'),'normal');
+  assert.ok(await page.locator('html').evaluate(el=>!el.classList.contains('high-contrast') && !el.classList.contains('classroom-view')));
+  await page.locator('#displaySettings summary').click();
   for (const form of ['ἔλαβον', 'ελαβον']) {
     await page.locator('#analyzeInput').fill(form);
     await page.locator('#analyzeBtn').click();
@@ -52,6 +67,8 @@ try {
   await page.locator('#clearRecentSearches').click();
   assert.equal(await page.locator('#recentSearchList button').count(), 0);
   await page.locator('[data-tab="conjugationTab"]').click();
+  await page.waitForFunction(()=>document.querySelector('[data-tab="conjugationTab"]').getAttribute('aria-pressed')==='true');
+  assert.equal(await page.locator('[data-tab="analyzeTab"]').getAttribute('aria-pressed'),'false');
   await page.waitForFunction(() => document.querySelector('#lemmaSelect')?.options?.length > 1, {}, { timeout: 30000 });
   await page.locator('#lemmaSelect').selectOption({ index: 1 });
   await page.waitForFunction(() => document.querySelector('#finiteSection')?.textContent?.trim().length > 0, {}, { timeout: 30000 });
