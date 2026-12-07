@@ -30,17 +30,38 @@
       <div class="topbar-badges" aria-label="Βασικές δυνατότητες">
         <span>Α΄ Λυκείου</span>
         <span>Πολυτονικό</span>
-        <span>Offline-ready</span>
+        <span>Στατική εφαρμογή</span>
       </div>
     </div>
   </header>
 
-  <main class="page" id="mainContent">
+  <aside class="display-settings" aria-label="Ρυθμίσεις προσβασιμότητας" id="displaySettings" hidden>
+    <details>
+      <summary>Ρυθμίσεις προβολής</summary>
+      <div class="display-settings-controls">
+        <label for="displayTextSize">Μέγεθος κειμένου</label>
+        <select id="displayTextSize"><option value="normal">Κανονικό</option><option value="large">Μεγάλο</option><option value="xlarge">Πολύ μεγάλο</option></select>
+        <label class="display-check"><input type="checkbox" id="displayContrast"> Υψηλή αντίθεση</label>
+        <label class="display-check"><input type="checkbox" id="displayClassroom"> Προβολή για την τάξη</label>
+        <button type="button" class="secondary-btn" id="displayReset">Επαναφορά</button>
+      </div>
+      <p class="minor-note" id="displayStatus" role="status" aria-live="polite"></p>
+    </details>
+  </aside>
+
+  <section class="page" id="startupPanel" aria-label="Κατάσταση εκκίνησης">
+    <div class="card" style="padding:1rem">
+      <p id="startupStatus" role="status" aria-live="polite">Φόρτωση της μορφολογικής βάσης. Η πρώτη εκκίνηση μπορεί να χρειαστεί περισσότερο χρόνο.</p>
+      <button id="startupRetry" type="button" hidden>Νέα προσπάθεια</button>
+      <noscript>Η εφαρμογή απαιτεί ενεργοποιημένη JavaScript.</noscript>
+    </div>
+  </section>
+  <main class="page" id="mainContent" tabindex="-1" aria-busy="true" inert>
     <nav class="tabs card" aria-label="Κύριες λειτουργίες">
-      <button class="tab-btn active" type="button" data-tab="analyzeTab">Αναγνώριση</button>
-      <button class="tab-btn" type="button" data-tab="conjugationTab">Πλήρης κλίση</button>
-      <button class="tab-btn" type="button" data-tab="gameTab">Εξάσκηση</button>
-      <button class="tab-btn" type="button" data-tab="infoTab">Πληροφορίες</button>
+      <button class="tab-btn active" type="button" data-tab="analyzeTab" aria-controls="analyzeTab" aria-pressed="true"><span>Αναγνώριση</span><small>Από τον τύπο στο λήμμα</small></button>
+      <button class="tab-btn" type="button" data-tab="conjugationTab" aria-controls="conjugationTab" aria-pressed="false"><span>Πλήρης κλίση</span><small>Πίνακες και σύγκριση</small></button>
+      <button class="tab-btn" type="button" data-tab="gameTab" aria-controls="gameTab" aria-pressed="false"><span>Εξάσκηση</span><small>Ασκήσεις και παιχνίδι</small></button>
+      <button class="tab-btn" type="button" data-tab="infoTab" aria-controls="infoTab" aria-pressed="false"><span>Πληροφορίες</span><small>Πηγές και μεθοδολογία</small></button>
     </nav>
 
     <section class="tab-panel active" id="analyzeTab" aria-labelledby="analyzeHeading">
@@ -55,6 +76,32 @@
           <div class="controls-row primary-search-row">
             <input id="analyzeInput" type="search" autocomplete="off" spellcheck="false" placeholder="π.χ. κατιδών, ἐποιήσαντο, λελυμένος">
             <button id="analyzeBtn" type="button">Αναγνώριση</button>
+          </div>
+          <div id="searchAssist" class="search-assist" hidden>
+            <div class="search-assist-actions">
+              <button type="button" class="text-chip" id="clearAnalyzeInput">Καθαρισμός</button>
+              <button type="button" class="text-chip" id="saveSearchBtn">Αποθήκευση τύπου</button>
+            </div>
+            <div id="schoolSuggestions" hidden>
+              <p class="search-assist-label" id="schoolSuggestionsLabel">Αντιστοιχίσεις σχολικού ευρετηρίου</p>
+              <div id="schoolSuggestionList" class="search-assist-chips" aria-labelledby="schoolSuggestionsLabel"></div>
+              <small>Κανονικοποιημένες γραφές, όχι επιβεβαιωμένες μορφολογικές αναλύσεις.</small>
+            </div>
+            <details id="polytonicKeyboard">
+              <summary>Βοηθητικό πολυτονικό πληκτρολόγιο</summary>
+              <p>Πρόσθεσε χαρακτήρες στη θέση του δρομέα ή στο επιλεγμένο κείμενο.</p>
+              <div id="polytonicKeys" class="search-assist-chips"></div>
+            </details>
+            <details id="recentSearches">
+              <summary>Πρόσφατες αναζητήσεις</summary>
+              <div id="recentSearchList" class="search-assist-chips"></div>
+              <button id="clearRecentSearches" type="button" class="text-chip">Διαγραφή ιστορικού</button>
+            </details>
+            <details id="savedSearches">
+              <summary>Αποθηκευμένοι τύποι</summary>
+              <div id="savedSearchList" class="search-assist-chips"></div>
+            </details>
+            <p id="searchAssistStatus" class="minor-note" role="status" aria-live="polite"></p>
           </div>
           <div class="example-row" aria-label="Παραδείγματα">
             <button class="text-chip analyze-example" type="button" data-form="ἔλαβον">ἔλαβον</button>
@@ -124,12 +171,42 @@
         </div>
       </section>
 
+      <section class="card verb-compare-controls" id="compareControls" aria-label="Εργαλεία σύγκρισης" hidden>
+        <div class="verb-compare-actions">
+          <button type="button" class="secondary-btn" id="compareCaptureA">Καταχώριση στην Α</button>
+          <button type="button" class="secondary-btn" id="compareCaptureB">Καταχώριση στη Β</button>
+          <button type="button" class="secondary-btn" id="compareClear">Εκκαθάριση σύγκρισης</button>
+          <a href="#verbCompareGrid">Μετάβαση στους πίνακες σύγκρισης</a>
+        </div>
+        <p id="compareStatus" role="status" aria-live="polite"></p>
+      </section>
+
       <div id="paradigmStatus" class="minor-note standalone-status" role="status" aria-live="polite"></div>
       <section id="finiteSection"></section>
       <section id="nonFiniteSection"></section>
+
+      <section class="card verb-compare" id="verbCompare" aria-labelledby="verbCompareHeading" hidden>
+        <h2 id="verbCompareHeading">Συγκριτική μελέτη δύο ρημάτων</h2>
+        <p>Επίλεξε ένα λήμμα από τον κατάλογο και καταχώρισέ το στην πρώτη στήλη. Στη συνέχεια επίλεξε δεύτερο λήμμα και καταχώρισέ το στη δεύτερη. Κάθε στήλη διατηρεί τους πίνακες που εμφανίζονταν κατά την καταχώριση, μαζί με τις αντίστοιχες ρυθμίσεις.</p>
+        <p><a href="#lemmaSelect">Επιστροφή στην επιλογή λήμματος</a></p>
+        <div id="verbCompareGrid" class="verb-compare-grid" tabindex="-1">
+          <article class="verb-compare-column" aria-labelledby="compareHeadingA">
+            <h3 id="compareHeadingA">Α — Πρώτο ρήμα</h3>
+            <div id="compareContentA">Δεν έχει καταχωριστεί λήμμα.</div>
+          </article>
+          <article class="verb-compare-column" aria-labelledby="compareHeadingB">
+            <h3 id="compareHeadingB">Β — Δεύτερο ρήμα</h3>
+            <div id="compareContentB">Δεν έχει καταχωριστεί λήμμα.</div>
+          </article>
+        </div>
+      </section>
     </section>
 
     <section class="tab-panel" id="gameTab" aria-labelledby="gameHeading">
+      <nav class="section-jump card" aria-label="Είδη εξάσκησης">
+        <a href="#gameHeading">Παιχνίδι και κάρτες</a>
+        <a href="#guidedPracticeHeading">Στοχευμένη εξάσκηση</a>
+      </nav>
       <section class="card game-shell">
         <div class="game-header">
           <div>
@@ -194,6 +271,26 @@
           <div class="empty-state">Επίλεξε ρυθμίσεις και πάτησε «Νέα κάρτα».</div>
         </div>
       </section>
+      <section class="card guided-practice" id="guidedPractice" aria-labelledby="guidedPracticeHeading" hidden>
+        <h2 id="guidedPracticeHeading">Στοχευμένη γραμματική εξάσκηση</h2>
+        <p>Παραγωγή ρηματικών τύπων από τα υπάρχοντα σχολικά παραδείγματα. Η αξιολόγηση αφορά τις καταχωρισμένες γραφές, όχι την εξαντλητική αποδοχή όλων των δυνατών τύπων.</p>
+        <div class="filter-grid">
+          <label class="field-group"><span>Ερωτήσεις</span><select id="guidedCount"><option>10</option><option>20</option><option>30</option></select></label>
+          <label class="field-group"><span>Χρόνος</span><select id="guidedTense"><option value="all">Όλοι</option><option value="present">Ενεστώτας</option><option value="imperfect">Παρατατικός</option><option value="future">Μέλλοντας</option><option value="aorist">Αόριστος</option><option value="perfect">Παρακείμενος</option><option value="pluperfect">Υπερσυντέλικος</option><option value="future perfect">Συντελεσμένος μέλλοντας</option></select></label>
+          <label class="field-group"><span>Φωνή</span><select id="guidedVoice"><option value="all">Όλες</option><option value="active">Ενεργητική</option><option value="middle">Μέση</option><option value="passive">Παθητική</option><option value="middle/passive">Μέση / Παθητική</option></select></label>
+          <label class="field-group"><span>Έγκλιση ή είδος τύπου</span><select id="guidedMood"><option value="all">Όλα</option><option value="indicative">Οριστική</option><option value="subjunctive">Υποτακτική</option><option value="optative">Ευκτική</option><option value="imperative">Προστακτική</option><option value="infinitive">Απαρέμφατο</option><option value="participle">Μετοχή</option></select></label>
+          <label class="field-group"><span>Ορθογραφία</span><select id="guidedStrict"><option value="loose">Ανοχή στα διακριτικά</option><option value="strict">Ακριβής πολυτονική γραφή</option></select></label>
+        </div>
+        <p class="minor-note">Η σχολική πηγή επιλέγεται από το φίλτρο «Πηγή» της εξάσκησης παραπάνω.</p>
+        <div class="guided-actions"><button type="button" id="guidedStart">Έναρξη συνεδρίας</button><button type="button" class="secondary-btn" id="guidedWorksheet" disabled>Λήψη φύλλου εργασίας</button><button type="button" class="secondary-btn" id="guidedReview" disabled>Επανάληψη λαθών</button></div>
+        <p id="guidedStatus" role="status" aria-live="polite"></p>
+        <div id="guidedQuestion" hidden>
+          <h3 id="guidedPrompt"></h3>
+          <form id="guidedAnswerForm"><label for="guidedAnswer">Απάντηση</label><div class="guided-actions"><input type="text" id="guidedAnswer" autocomplete="off" spellcheck="false"><button type="submit" id="guidedCheck">Έλεγχος</button><button type="button" class="secondary-btn" id="guidedReveal">Εμφάνιση απάντησης</button><button type="button" class="secondary-btn" id="guidedNext" disabled>Επόμενη</button></div></form>
+          <p id="guidedFeedback" role="status" aria-live="polite"></p>
+        </div>
+        <div id="guidedResults" hidden></div>
+      </section>
     </section>
 
     <section class="tab-panel" id="infoTab" aria-labelledby="infoHeading">
@@ -202,7 +299,7 @@
         <h2 id="infoHeading">Πληροφορίες</h2>
         <div class="info-prose">
           <p>Η εφαρμογή οργανώνει το αρχαιοελληνικό ρήμα με αφετηρία τα σχολικά κείμενα της Α΄ Λυκείου. Η <strong>Αναγνώριση</strong> παραμένει ευρεία και μπορεί να αξιοποιεί το συμπληρωματικό σύνολο Kalos. Η <strong>Πλήρης κλίση</strong>, αντίθετα, περιορίζεται στα σχολικά λήμματα και προτιμά τα χειροκίνητα ή προ-Kalos παραδείγματα, ώστε να παρουσιάζονται πρόσωπα, αριθμοί, εγκλίσεις, φωνές, απαρέμφατα και μετοχές με συνεκτικό τρόπο.</p>
-          <p>Οι εμφανίσεις στα σχολικά βιβλία προέκυψαν από τα αρχαιοελληνικά τμήματα των συνημμένων PDF και αντιστοιχίζονται κατά την εκτέλεση με τον μορφολογικό δείκτη της εφαρμογής. Οι σελίδες που εμφανίζονται είναι σελίδες PDF. Η ετυμολογική πληροφορία διατυπώνεται συντηρητικά: εμφανίζεται ελεγμένη σημείωση από τα μεταδεδομένα ή ασφαλής μορφολογική ανάλυση σύνθετου ρήματος· δεν παράγονται υποθετικές ιστορικές ετυμολογίες.</p>
+          <p>Οι εμφανίσεις στα σχολικά βιβλία προέκυψαν από τα αρχαιοελληνικά τμήματα των συνημμένων PDF και αντιστοιχίζονται κατά την εκτέλεση με τον μορφολογικό δείκτη της εφαρμογής. Η συμπαγής σχολική βάση τεκμηριώνει την αντιστοίχιση σε επίπεδο εγχειριδίου, όχι την ακριβή σελίδα PDF. Η ετυμολογική πληροφορία διατυπώνεται συντηρητικά: εμφανίζεται ελεγμένη σημείωση από τα μεταδεδομένα ή ασφαλής μορφολογική ανάλυση σύνθετου ρήματος· δεν παράγονται υποθετικές ιστορικές ετυμολογίες.</p>
         </div>
         <div class="corpus-summary-grid" id="corpusSummary"></div>
       </section>
@@ -223,31 +320,36 @@
 
   <footer class="site-footer">
     <span>Ancient Greek Verb Lab</span>
-    <span id="buildLabel">Σχολική έκδοση 2026</span>
+    <span id="buildLabel">Σχολική έκδοση v8.0.0</span>
   </footer>
 
-  <script src="data/bootstrap.bundle.js"></script>
-  <script src="data/zzzz_finalConsolidatedPatch_v5.js"></script>
-  <script src="data/agvl_prebase_stabilized_2026_04_17.js"></script>
-  <script src="data/generatedParadigmsKaikkiStage3_part01.js"></script>
-  <script src="data/generatedParadigmsKaikkiStage3_part02.js"></script>
-  <script src="data/generatedParadigmsKaikkiStage3_part03.js"></script>
-  <script src="data/generatedParadigmsKaikkiStage3_part04.js"></script>
-  <script src="data/generatedParadigmsKaikkiStage5Backfill.js"></script>
-  <script src="data/generatedParadigmsKaikkiStage6Remaining.js"></script>
-  <script src="data/agvl_postbase_stabilized_2026_04_17.js"></script>
-  <script src="data/agvl_completion_patch_2026_04_17.js"></script>
-  <script src="data/agvl_stabilization_final_2026_04_17.js"></script>
-  <script src="data/agvl_micro_patch_2026_04_17.js"></script>
-  <script src="data/kalos_finite_manifest.js"></script>
-  <script src="data/school_corpus_manifest.js"></script>
-  <script src="data/school_corpus_packed_01.js"></script>
-  <script src="data/school_corpus_packed_02.js"></script>
-  <script src="viewer.js"></script>
+  <script src="data/bootstrap.bundle.js" defer></script>
+  <script src="data/zzzz_finalConsolidatedPatch_v5.js" defer></script>
+  <script src="data/agvl_prebase_stabilized_2026_04_17.js" defer></script>
+  <script src="data/generatedParadigmsKaikkiStage3_part01.js" defer></script>
+  <script src="data/generatedParadigmsKaikkiStage3_part02.js" defer></script>
+  <script src="data/generatedParadigmsKaikkiStage3_part03.js" defer></script>
+  <script src="data/generatedParadigmsKaikkiStage3_part04.js" defer></script>
+  <script src="data/generatedParadigmsKaikkiStage5Backfill.js" defer></script>
+  <script src="data/generatedParadigmsKaikkiStage6Remaining.js" defer></script>
+  <script src="data/agvl_postbase_stabilized_2026_04_17.js" defer></script>
+  <script src="data/agvl_completion_patch_2026_04_17.js" defer></script>
+  <script src="data/agvl_stabilization_final_2026_04_17.js" defer></script>
+  <script src="data/agvl_micro_patch_2026_04_17.js" defer></script>
+  <script src="data/kalos_finite_manifest.js" defer></script>
+  <script src="data/school_corpus_manifest.js" defer></script>
+  <script src="data/school_corpus_packed_01.js" defer></script>
+  <script src="data/school_corpus_packed_02.js" defer></script>
+  <script src="search-assist.js" defer></script>
+  <script src="verb-compare.js" defer></script>
+  <script src="guided-practice.js" defer></script>
+  <script src="question-integrity.js" defer></script>
+  <script src="display-settings.js" defer></script>
+  <script src="viewer.js" defer></script>
 <details class="app-citation"><summary>Σχετικά με την εφαρμογή · Παραπομπή</summary>
-  <p>Ιωάννης Κ. Τζωρτζακάκης · Έκδοση 7</p>
+  <p>Ιωάννης Κ. Τζωρτζακάκης · Έκδοση 8.0.0</p>
   <p>Αναγνώριση και κλίση αρχαιοελληνικών ρηματικών τύπων με παραδείγματα από το σχολικό σώμα κειμένων.</p>
-  <p>Τζωρτζακάκης, Ι. Κ. (2026). <cite>Ancient Greek Verb Lab</cite> (έκδοση 7) [Λογισμικό].</p>
+  <p>Τζωρτζακάκης, Ι. Κ. (2026). <cite>Ancient Greek Verb Lab</cite> (έκδοση 8.0.0) [Λογισμικό].</p>
   <p><a href="https://github.com/itzortzak/Ancient-Greek-Verb-Lab/releases">Αρχείο εκδόσεων</a> · <a href="https://doi.org/10.5281/zenodo.19705334">Προηγούμενη αρχειοθετημένη έκδοση</a> · <a href="https://github.com/itzortzak/Ancient-Greek-Verb-Lab/blob/agent/school-corpus-full-paradigms/README.md">Τεκμηρίωση του σχολικού σώματος και των δεδομένων κλίσης.</a></p>
 </details>
 </body>
