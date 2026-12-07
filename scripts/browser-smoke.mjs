@@ -78,6 +78,26 @@ try {
     const card = document.querySelector('#gameCard');
     return card && card.textContent.trim().length > 0 && !card.textContent.includes('Επίλεξε ρυθμίσεις και πάτησε');
   }, {}, { timeout: 30000 });
+  await page.locator('#guidedPractice').waitFor({ state: 'visible' });
+  await page.locator('#guidedCount').selectOption('10');
+  await page.locator('#guidedTense').selectOption('present');
+  await page.locator('#guidedVoice').selectOption('active');
+  await page.locator('#guidedMood').selectOption('indicative');
+  await page.locator('#guidedStart').click();
+  await page.locator('#guidedQuestion').waitFor({ state: 'visible', timeout: 30000 });
+  assert.match(await page.locator('#guidedPrompt').innerText(), /^1\/10/);
+  const download = page.waitForEvent('download');
+  await page.locator('#guidedWorksheet').click();
+  assert.equal((await download).suggestedFilename(), 'agvl-worksheet.txt');
+  for(let i=0;i<10;i++){
+    await page.locator('#guidedReveal').click();
+    assert.match(await page.locator('#guidedFeedback').innerText(), /Καταχωρισμένοι τύποι:/);
+    await page.locator('#guidedNext').click();
+  }
+  assert.match(await page.locator('#guidedResults').innerText(), /0\/10/);
+  await page.locator('#guidedReview').click();
+  await page.locator('#guidedQuestion').waitFor({ state: 'visible' });
+  assert.match(await page.locator('#guidedPrompt').innerText(), /^1\/10/);
   assert.deepEqual(errors, [], 'Uncaught JavaScript errors');
   // Simulate a missing app shard on a fresh page; the startup gate must remain locked.
   const failed = await browser.newPage();
