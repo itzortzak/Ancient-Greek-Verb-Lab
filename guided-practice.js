@@ -4,8 +4,8 @@
   const panel = $('guidedPractice');
   if (!panel) return;
   let api, questions = [], results = [], index = 0, strict = false, answered = false, completed = false;
-  const normalize = s => String(s).trim().normalize('NFC').toLocaleLowerCase('el').replace(/ς/g,'σ');
-  const loose = s => normalize(s).normalize('NFD').replace(/\p{M}/gu,'');
+  const normalize = s => String(s).trim().normalize('NFC');
+  const loose = s => normalize(s).toLocaleLowerCase('el').replace(/ς/g,'σ').normalize('NFD').replace(/\p{M}/gu,'');
   const shuffle = a => { const b = [...a]; for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]];}return b; };
   const labels = id => $(id).selectedOptions[0]?.textContent || '';
   const say = s => { $('guidedStatus').textContent = s; };
