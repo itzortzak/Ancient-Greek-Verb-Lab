@@ -8,12 +8,18 @@
     const overlap = (left,right) => left.some(x => right.includes(x));
     const allFor = lemma => api.entries(lemma).filter(e=>e.form);
     function recognize(lemma, entries) {
-      const all = allFor(lemma);
+      const analysesByKey = new Map();
+      for (const e of allFor(lemma)) {
+        const label = api.label(e);
+        for (const k of keysFor(e.form)) {
+          if (!analysesByKey.has(k)) analysesByKey.set(k, new Set());
+          if (label) analysesByKey.get(k).add(label);
+        }
+      }
       for (const candidate of api.shuffle(entries)) {
         const form = api.display(candidate.form);
         if (!form) continue;
-        const matching = all.filter(e=>overlap(keysFor(candidate.form),keysFor(e.form)));
-        const analyses = unique(matching.map(api.label));
+        const analyses = unique(keysFor(candidate.form).flatMap(k=>[...(analysesByKey.get(k)||[])]));
         // Even accent-insensitive homographs are treated conservatively.
         if (analyses.length !== 1) continue;
         const correct = analyses[0];
