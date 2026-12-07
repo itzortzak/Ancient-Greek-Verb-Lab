@@ -440,3 +440,8 @@ button.secondary-btn {
   box-shadow: none !important;
 }
 .no-school-highlights .school-attested::after { content: ""; }
+
+/* Ensure startup elements respect the native hidden state. */
+#startupPanel[hidden], #startupRetry[hidden] { display: none !important; }
+#startupPanel .card { padding: 1rem; }
+#startupStatus { margin: 0 0 .75rem; overflow-wrap: anywhere; }
