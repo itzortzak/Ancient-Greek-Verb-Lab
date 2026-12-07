@@ -35,6 +35,20 @@
     </div>
   </header>
 
+  <aside class="display-settings" aria-label="Ρυθμίσεις προσβασιμότητας" id="displaySettings" hidden>
+    <details>
+      <summary>Ρυθμίσεις προβολής</summary>
+      <div class="display-settings-controls">
+        <label for="displayTextSize">Μέγεθος κειμένου</label>
+        <select id="displayTextSize"><option value="normal">Κανονικό</option><option value="large">Μεγάλο</option><option value="xlarge">Πολύ μεγάλο</option></select>
+        <label class="display-check"><input type="checkbox" id="displayContrast"> Υψηλή αντίθεση</label>
+        <label class="display-check"><input type="checkbox" id="displayClassroom"> Προβολή για την τάξη</label>
+        <button type="button" class="secondary-btn" id="displayReset">Επαναφορά</button>
+      </div>
+      <p class="minor-note" id="displayStatus" role="status" aria-live="polite"></p>
+    </details>
+  </aside>
+
   <section class="page" id="startupPanel" aria-label="Κατάσταση εκκίνησης">
     <div class="card" style="padding:1rem">
       <p id="startupStatus" role="status" aria-live="polite">Φόρτωση της μορφολογικής βάσης. Η πρώτη εκκίνηση μπορεί να χρειαστεί περισσότερο χρόνο.</p>
@@ -42,12 +56,12 @@
       <noscript>Η εφαρμογή απαιτεί ενεργοποιημένη JavaScript.</noscript>
     </div>
   </section>
-  <main class="page" id="mainContent" aria-busy="true" inert>
+  <main class="page" id="mainContent" tabindex="-1" aria-busy="true" inert>
     <nav class="tabs card" aria-label="Κύριες λειτουργίες">
-      <button class="tab-btn active" type="button" data-tab="analyzeTab">Αναγνώριση</button>
-      <button class="tab-btn" type="button" data-tab="conjugationTab">Πλήρης κλίση</button>
-      <button class="tab-btn" type="button" data-tab="gameTab">Εξάσκηση</button>
-      <button class="tab-btn" type="button" data-tab="infoTab">Πληροφορίες</button>
+      <button class="tab-btn active" type="button" data-tab="analyzeTab" aria-controls="analyzeTab" aria-pressed="true"><span>Αναγνώριση</span><small>Από τον τύπο στο λήμμα</small></button>
+      <button class="tab-btn" type="button" data-tab="conjugationTab" aria-controls="conjugationTab" aria-pressed="false"><span>Πλήρης κλίση</span><small>Πίνακες και σύγκριση</small></button>
+      <button class="tab-btn" type="button" data-tab="gameTab" aria-controls="gameTab" aria-pressed="false"><span>Εξάσκηση</span><small>Ασκήσεις και παιχνίδι</small></button>
+      <button class="tab-btn" type="button" data-tab="infoTab" aria-controls="infoTab" aria-pressed="false"><span>Πληροφορίες</span><small>Πηγές και μεθοδολογία</small></button>
     </nav>
 
     <section class="tab-panel active" id="analyzeTab" aria-labelledby="analyzeHeading">
@@ -189,6 +203,10 @@
     </section>
 
     <section class="tab-panel" id="gameTab" aria-labelledby="gameHeading">
+      <nav class="section-jump card" aria-label="Είδη εξάσκησης">
+        <a href="#gameHeading">Παιχνίδι και κάρτες</a>
+        <a href="#guidedPracticeHeading">Στοχευμένη εξάσκηση</a>
+      </nav>
       <section class="card game-shell">
         <div class="game-header">
           <div>
@@ -326,6 +344,7 @@
   <script src="verb-compare.js" defer></script>
   <script src="guided-practice.js" defer></script>
   <script src="question-integrity.js" defer></script>
+  <script src="display-settings.js" defer></script>
   <script src="viewer.js" defer></script>
 <details class="app-citation"><summary>Σχετικά με την εφαρμογή · Παραπομπή</summary>
   <p>Ιωάννης Κ. Τζωρτζακάκης · Έκδοση 7</p>
