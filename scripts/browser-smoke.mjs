@@ -51,6 +51,23 @@ try {
   await page.waitForFunction(() => document.querySelector('#lemmaSelect')?.options?.length > 1, {}, { timeout: 30000 });
   await page.locator('#lemmaSelect').selectOption({ index: 1 });
   await page.waitForFunction(() => document.querySelector('#finiteSection')?.textContent?.trim().length > 0, {}, { timeout: 30000 });
+  await page.locator('#compareCaptureA').click();
+  assert.ok(await page.locator('#compareContentA table').count() > 0);
+  const firstHeading = await page.locator('#compareHeadingA').innerText();
+  const firstSnapshot = await page.locator('#compareContentA').textContent();
+  await page.locator('#compareCaptureB').click();
+  assert.match(await page.locator('#compareStatus').innerText(), /διαφορετικό λήμμα/);
+  const secondIndex = await page.locator('#lemmaSelect').evaluate(s => Array.from(s.options).findIndex(o => o.value && o.value !== s.value));
+  assert.ok(secondIndex >= 0);
+  await page.locator('#lemmaSelect').selectOption({ index: secondIndex });
+  await page.waitForFunction(() => document.querySelector('#finiteSection table') || document.querySelector('#nonFiniteSection table'));
+  await page.locator('#compareCaptureB').click();
+  assert.ok(await page.locator('#compareContentB table').count() > 0);
+  assert.notEqual(await page.locator('#compareHeadingB').innerText(), firstHeading);
+  assert.equal(await page.locator('#compareContentA').textContent(), firstSnapshot);
+  assert.equal(await page.locator('#compareContentA [id], #compareContentB [id]').count(), 0);
+  await page.locator('#compareClear').click();
+  assert.equal(await page.locator('#compareContentA table, #compareContentB table').count(), 0);
   await page.locator('[data-tab="gameTab"]').click();
   await page.locator('#newQuestionBtn').click();
   await page.waitForFunction(() => {
