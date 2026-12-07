@@ -114,7 +114,22 @@
     await verify(appBytes, manifest.appSourceSha256, 'την εφαρμογή');
     setStartupStatus('Προετοιμασία των μορφολογικών δεικτών…');
     const source = new TextDecoder().decode(appBytes);
-    (0, eval)(`${source}\n//# sourceURL=agvl-school-app.js`);
+    // Attach a narrow read-only bridge to the verified legacy closure.
+    // The packed source and its manifest hash remain unchanged.
+    const ending = '})();';
+    const original = source.trimEnd();
+    if (!original.endsWith(ending)) throw new Error('Μη αναμενόμενη δομή του σχολικού κώδικα.');
+    const bridge = `
+  window.AGVLGuidedPractice?.attach({
+    lemmas: () => schoolLemmaList.slice(),
+    appearsInBook: (lemma, book) => book === 'all' || lemmaAppearsInBook(lemma, book),
+    entries: lemma => gameEntriesForLemma(lemma, 'complete'),
+    lemmaLabel: getDisplayLemma,
+    descriptor: descriptorFor,
+    alternatives: value => expandAlternativeForms(value).map(displayForm)
+  });
+`;
+    (0, eval)(original.slice(0, -ending.length) + bridge + ending + '\n//# sourceURL=agvl-school-app.js');
 
     delete window.AGVL_APP_PACKED_PARTS;
     delete window.SCHOOL_CORPUS_PACKED_PARTS;
