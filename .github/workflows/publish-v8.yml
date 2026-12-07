@@ -1,0 +1,67 @@
+name: Publish v8.0.0 after verified production checks
+
+on:
+  workflow_run:
+    workflows: ["Validate school corpus release", "Browser smoke tests"]
+    types: [completed]
+    branches: [agent/school-corpus-full-paradigms]
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: write
+
+concurrency:
+  group: agvl-v8-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirm exact production commit passed both workflows
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CANDIDATE: ${{ github.event.workflow_run.head_sha }}
+          REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=agent/school-corpus-full-paradigms
+          head=$(gh api "repos/$REPO/branches/$branch" --jq .commit.sha)
+          sha="${CANDIDATE:-$head}"
+          if [[ "$sha" != "$head" ]]; then echo "Skipping obsolete commit"; exit 0; fi
+          runs=$(gh api "repos/$REPO/actions/runs?head_sha=$sha&per_page=100")
+          for name in "Validate school corpus release" "Browser smoke tests"; do
+            if ! jq -e --arg name "$name" --arg sha "$sha" --arg branch "$branch" '.workflow_runs | any(.name == $name and .head_sha == $sha and .head_branch == $branch and .event == "push" and .conclusion == "success")' <<<"$runs" >/dev/null; then
+              echo "Awaiting successful $name for $sha"; exit 0
+            fi
+          done
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.sha != ''
+        with:
+          ref: ${{ steps.gate.outputs.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Create immutable release archive
+        if: steps.gate.outputs.sha != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ steps.gate.outputs.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag=v8.0.0
+          grep -Fxq 'version: "8.0.0"' CITATION.cff
+          if gh release view "$tag" >/dev/null 2>&1; then echo "Release already exists; no changes made"; exit 0; fi
+          if git rev-parse --verify -q "refs/tags/$tag" >/dev/null; then
+            test "$(git rev-parse "refs/tags/$tag^{commit}")" = "$SHA"
+          fi
+          test "$(gh api "repos/$REPO/branches/agent/school-corpus-full-paradigms" --jq .commit.sha)" = "$SHA"
+          archive="Ancient_Greek_Verb_Lab_${tag}_source.zip"
+          git archive --format=zip --output="$archive" "$SHA"
+          gh release create "$tag" "$archive" --target "$SHA" --title "Ancient Greek Verb Lab v8.0.0" --notes-file CHANGELOG.md
