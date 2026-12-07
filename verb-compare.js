@@ -10,6 +10,11 @@
   // Read-only snapshots must not duplicate IDs or retain actionable controls.
   function snapshot(source) {
     const copy = source.cloneNode(true);
+    const originalRows = source.querySelectorAll('.dual-row,.dual-table,.empty-row');
+    const copiedRows = copy.querySelectorAll('.dual-row,.dual-table,.empty-row');
+    originalRows.forEach((row, i) => {
+      copiedRows[i].style.setProperty('display', getComputedStyle(row).display, 'important');
+    });
     for (const el of [copy, ...copy.querySelectorAll('*')]) {
       for (const attr of Array.from(el.attributes)) {
         if (/^(id|for|aria-controls|aria-labelledby|aria-describedby|aria-owns|aria-activedescendant|autofocus|tabindex|on.*)$/i.test(attr.name)) el.removeAttribute(attr.name);
