@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the specific archived release."
+message: "If you use this software, please cite the specific version or commit."
 type: software
 title: "Ancient Greek Verb Lab"
-version: "8.0.0"
+version: "8.1.0"
 url: "https://itzortzak.github.io/Ancient-Greek-Verb-Lab/"
 authors:
   - family-names: "Tzortzakakis"
