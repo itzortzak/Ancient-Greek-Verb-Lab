@@ -42,7 +42,7 @@ window.SCHOOL_CORPUS = Object.assign(window.SCHOOL_CORPUS || {}, {
     'data/app_bundle_packed_04.js'
   ],
   corpusSha256: '73f7e64250f2427c05d5c5704beb96dba9e55097136ea36dede5c3f48a211742',
-  appSourceSha256: 'c96374d6de7640ec7598b3b28b9bd2fdd70ef7687537e733fa4765bf945f6bfa',
+  appSourceSha256: '27cab71628c689eafb7060bfa14488ca88044165af4311c55509a5056bf5839f',
   notes: [
     'Το Kalos παραμένει διαθέσιμο μόνο ως συμπληρωματική πηγή αναγνώρισης τύπων.',
     'Η κλίση προβάλλει κατά προτεραιότητα τα πλήρη χειροκίνητα και προ-Kalos παραδείγματα.',

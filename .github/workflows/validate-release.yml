@@ -45,5 +45,7 @@ jobs:
             validation.log
             validation-report.json
             morphology-inventory.json
+            morphology-changes.jsonl
+            morphology-unresolved.jsonl
           if-no-files-found: warn
           retention-days: 14
