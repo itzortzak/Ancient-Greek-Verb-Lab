@@ -121,7 +121,7 @@
     if (!original.endsWith(ending)) throw new Error('Μη αναμενόμενη δομή του σχολικού κώδικα.');
     const bridge = `
   const integrity = window.AGVLQuestionIntegrity?.create({
-    entries: lemma => gameEntriesForLemma(lemma, 'complete'),
+    entries: lemma => getParadigmEntries(lemma),
     alternatives: value => expandAlternativeForms(value).map(displayForm),
     display: displayForm,
     label: labelFor,

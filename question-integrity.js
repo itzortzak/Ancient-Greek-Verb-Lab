@@ -3,10 +3,20 @@
   'use strict';
   const key = value => String(value ?? '').normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase('el').replace(/ς/g,'σ').trim();
   const unique = values => [...new Set(values.filter(Boolean))];
+  const exactWriting = value => String(value ?? '').trim().normalize('NFC');
+  // Do not collapse the iota subscript or diaeresis: only accent and breathing
+  // signs may be ignored in the explicitly selected tolerance mode.
+  const tolerantWriting = value => exactWriting(value).toLocaleLowerCase('el').replace(/ς/g,'σ').normalize('NFD').replace(/[\u0300\u0301\u0342\u0313\u0314]/gu,'').normalize('NFC');
+  const answerMatches = (input,answers,strict=true) => {
+    const normalize = strict ? exactWriting : tolerantWriting;
+    return answers.some(answer=>normalize(answer)===normalize(input));
+  };
+
   function create(api) {
     const keysFor = form => unique([form, ...api.alternatives(form)].map(key));
     const overlap = (left,right) => left.some(x => right.includes(x));
     const allFor = lemma => api.entries(lemma).filter(e=>e.form);
+    const usable = e => Boolean(e && e.form && api.label(e) && api.descriptor(e));
     function recognize(lemma, entries) {
       const analysesByKey = new Map();
       for (const e of allFor(lemma)) {
@@ -16,8 +26,8 @@
           if (label) analysesByKey.get(k).add(label);
         }
       }
-      for (const candidate of api.shuffle(entries)) {
-        const form = api.display(candidate.form);
+      for (const candidate of api.shuffle(entries.filter(usable))) {
+        const form = api.alternatives(candidate.form).map(api.display).find(Boolean);
         if (!form) continue;
         const analyses = unique(keysFor(candidate.form).flatMap(k=>[...(analysesByKey.get(k)||[])]));
         // Even accent-insensitive homographs are treated conservatively.
@@ -31,15 +41,15 @@
     }
     function produce(lemma, entries) {
       const all = allFor(lemma);
-      for (const candidate of api.shuffle(entries)) {
+      for (const candidate of api.shuffle(entries.filter(usable))) {
         const descriptor = api.descriptor(candidate);
-        const correct = api.display(candidate.form);
+        const correct = api.alternatives(candidate.form).map(api.display).find(Boolean);
         if (!descriptor || !correct)continue;
         const accepted = unique(all.filter(e=>api.descriptor(e)===descriptor).flatMap(e=>keysFor(e.form)));
         const distractors = [];
         const seen = new Set([key(correct)]);
         for(const e of api.shuffle(entries)){
-          const form = api.display(e.form), k=key(form);
+          const form = api.alternatives(e.form).map(api.display).find(Boolean), k=key(form);
           if(!form || seen.has(k) || overlap(accepted,keysFor(e.form)))continue;
           distractors.push(form);seen.add(k);
           if(distractors.length===3)break;
@@ -59,5 +69,5 @@
     }
     return {recognize,produce,source};
   }
-  root.AGVLQuestionIntegrity = Object.freeze({create,key});
+  root.AGVLQuestionIntegrity = Object.freeze({create,key,answerMatches});
 })(typeof window === 'undefined' ? globalThis : window);

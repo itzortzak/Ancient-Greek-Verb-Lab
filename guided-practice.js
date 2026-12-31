@@ -4,8 +4,6 @@
   const panel = $('guidedPractice');
   if (!panel) return;
   let api, questions = [], results = [], index = 0, strict = false, answered = false, completed = false;
-  const normalize = s => String(s).trim().normalize('NFC');
-  const loose = s => normalize(s).toLocaleLowerCase('el').replace(/ς/g,'σ').normalize('NFD').replace(/\p{M}/gu,'');
   const shuffle = a => { const b = [...a]; for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]];}return b; };
   const labels = id => $(id).selectedOptions[0]?.textContent || '';
   const say = s => { $('guidedStatus').textContent = s; };
@@ -58,7 +56,7 @@
     $('guidedResults').hidden = true;
     $('guidedReview').disabled = true;
     $('guidedWorksheet').disabled = false;
-    say(note+' · '+items.length+' ερωτήσεις · '+(strict?'Ακριβής πολυτονική γραφή':'Ανοχή στα διακριτικά'));
+    say(note+' · '+items.length+' ερωτήσεις · '+(strict?'Ακριβής πολυτονική γραφή':'Ανοχή σε τόνους και πνεύματα'));
     show();
   }
   function start() {
@@ -73,11 +71,12 @@
     if (answered || !questions[index]) return;
     const input = $('guidedAnswer').value.trim();
     if (!reveal && !input) { $('guidedFeedback').textContent='Γράψε πρώτα μια απάντηση.'; return; }
-    const q = questions[index], norm = strict?normalize:loose;
-    const matched = !reveal && q.answers.some(a=>norm(a)===norm(input));
+    const q = questions[index];
+    const matched = !reveal && window.AGVLQuestionIntegrity.answerMatches(input,q.answers,strict);
+    const exactMatch = !reveal && window.AGVLQuestionIntegrity.answerMatches(input,q.answers,true);
     results.push({q,input,matched,reveal});
     answered = true;
-    $('guidedFeedback').textContent = (matched?'Αντιστοιχεί στην καταχωρισμένη γραφή. ':reveal?'Εμφάνιση λύσης. ':'Δεν αντιστοιχεί στις καταχωρισμένες γραφές. ')+'Καταχωρισμένοι τύποι: '+q.answers.join(' / ');
+    $('guidedFeedback').textContent = (matched?(exactMatch?'Αντιστοιχεί στην καταχωρισμένη γραφή. ':'Αποδεκτή με ανοχή στους τόνους και στα πνεύματα· έλεγξε την πολυτονική γραφή. '):reveal?'Εμφάνιση λύσης. ':'Δεν αντιστοιχεί στις καταχωρισμένες γραφές. ')+'Καταχωρισμένοι τύποι: '+q.answers.join(' / ');
     $('guidedAnswer').disabled = true;
     $('guidedCheck').disabled = true;
     $('guidedReveal').disabled = true;
@@ -96,7 +95,7 @@
     target.append(title);
     const stats = new Map();
     for(const r of results) {
-      const k=r.q.tense+' / '+r.q.voice+' / '+r.q.mood;
+      const k=JSON.stringify([r.q.tense,r.q.voice,r.q.mood]);
       const item=stats.get(k)||{correct:0,total:0};
       item.total++;if(r.matched)item.correct++;
       stats.set(k,item);
@@ -105,7 +104,7 @@
     const translations={present:'Ενεστώτας',imperfect:'Παρατατικός',future:'Μέλλοντας',aorist:'Αόριστος',perfect:'Παρακείμενος',pluperfect:'Υπερσυντέλικος','future perfect':'Συντελεσμένος μέλλοντας',active:'Ενεργητική',middle:'Μέση',passive:'Παθητική','middle/passive':'Μέση / Παθητική',indicative:'Οριστική',subjunctive:'Υποτακτική',optative:'Ευκτική',imperative:'Προστακτική',infinitive:'Απαρέμφατο',participle:'Μετοχή'};
     for(const [key,val] of stats) {
       const li=document.createElement('li');
-      li.textContent=key.split(' / ').map(k=>translations[k]||k).join(' · ')+': '+val.correct+'/'+val.total;
+      li.textContent=JSON.parse(key).map(k=>translations[k]||k).join(' · ')+': '+val.correct+'/'+val.total;
       groups.append(li);
     }
     target.append(groups);

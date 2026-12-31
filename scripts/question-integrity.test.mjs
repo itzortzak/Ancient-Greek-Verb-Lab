@@ -4,7 +4,7 @@ import vm from 'node:vm';
 const sandbox = {};
 vm.createContext(sandbox);
 vm.runInContext(fs.readFileSync('question-integrity.js','utf8'),sandbox);
-const {create,key} = sandbox.AGVLQuestionIntegrity;
+const {create,key,answerMatches} = sandbox.AGVLQuestionIntegrity;
 const rows = [
   {form:'ἔλαβον',label:'Α΄ ενικό',descriptor:'αόριστος α΄ ενικό'},
   {form:'ἔλαβον',label:'Γ΄ πληθυντικό',descriptor:'αόριστος γ΄ πληθυντικό'},
@@ -38,3 +38,13 @@ assert.equal(guard.source('none'),null);
 assert.equal(guard.source('single').correct,'a');
 assert.equal(new Set(guard.source('single').choices).size,4);
 console.log('Question integrity: ambiguity, alternatives and school source fixtures PASS');
+
+assert.equal(answerMatches('εὑρεῖν'.normalize('NFD'),['εὑρεῖν']),true);
+assert.equal(answerMatches('εὕρε',['εὑρέ']),false);
+assert.equal(answerMatches('ευρε',['εὑρέ'],false),true);
+assert.equal(answerMatches('λυσῃ',['λύσῃ'],false),true);
+assert.equal(answerMatches('λυση',['λύσῃ'],false),false);
+assert.equal(answerMatches('αι',['αϊ'],false),false);
+assert.equal(answerMatches('ἔλαβε',['ἔλαβε','ἔλαβεν']),true);
+assert.equal(answerMatches('ἔλαβεν',['ἔλαβε','ἔλαβεν']),true);
+console.log('Strict and tolerant polytonic answer matching PASS');

@@ -33,6 +33,9 @@ jobs:
       - name: Validate question integrity fixtures
         run: node scripts/question-integrity.test.mjs
 
+      - name: Audit morphological data and school grammar fixtures
+        run: node --max-old-space-size=4096 scripts/audit-morphology.mjs
+
       - name: Upload validation report
         if: always()
         uses: actions/upload-artifact@v4
@@ -41,5 +44,6 @@ jobs:
           path: |
             validation.log
             validation-report.json
+            morphology-inventory.json
           if-no-files-found: warn
           retention-days: 14

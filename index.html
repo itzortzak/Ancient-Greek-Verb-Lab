@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Αναγνώριση και πλήρης κλίση αρχαιοελληνικών ρημάτων από τα σχολικά βιβλία της Α΄ Λυκείου.">
+  <meta name="description" content="Αναγνώριση και καταχωρισμένα κλιτικά παραδείγματα αρχαιοελληνικών ρημάτων με ευρετήριο σχολικών βιβλίων της Α΄ Λυκείου.">
   <title>Ancient Greek Verb Lab</title>
   <link rel="stylesheet" href="style.css">
   <style>
@@ -25,7 +25,7 @@
       <div>
         <p class="eyebrow">Σχολικό εργαστήριο αρχαιοελληνικού ρήματος</p>
         <h1>Ancient Greek Verb Lab</h1>
-        <p class="topbar-subtitle">Αναγνώριση τύπων, μετάφραση, ετυμολογική σημείωση και πλήρης κλίση των ρημάτων των σχολικών εγχειριδίων.</p>
+        <p class="topbar-subtitle">Αναγνώριση τύπων, σημασίες, ετυμολογικές σημειώσεις και κλιτικά παραδείγματα με σχολικό ευρετήριο.</p>
       </div>
       <div class="topbar-badges" aria-label="Βασικές δυνατότητες">
         <span>Α΄ Λυκείου</span>
@@ -123,7 +123,7 @@
           <div>
             <p class="section-kicker">Σώμα σχολικών εγχειριδίων</p>
             <h2 id="conjugationHeading">Πλήρης κλίση ρήματος</h2>
-            <p>Ο κατάλογος περιλαμβάνει μόνο λήμματα που εντοπίστηκαν στα συνημμένα σχολικά βιβλία. Το Kalos χρησιμοποιείται παρασκηνιακά στην αναγνώριση και δεν υποκαθιστά τα πλήρη παραδείγματα.</p>
+            <p>Ο κατάλογος περιλαμβάνει λήμματα που αντιστοιχίστηκαν στο σχολικό ευρετήριο χωρίς τόνους και πνεύματα. Το Kalos χρησιμοποιείται παρασκηνιακά στην αναγνώριση και δεν υποκαθιστά τα πλήρη παραδείγματα.</p>
           </div>
           <div class="corpus-counter" id="corpusCounter">Προετοιμασία σχολικού καταλόγου…</div>
         </div>
@@ -210,9 +210,9 @@
       <section class="card game-shell">
         <div class="game-header">
           <div>
-            <p class="section-kicker">Ελεγμένοι σχολικοί τύποι</p>
+            <p class="section-kicker">Εξάσκηση σε καταχωρισμένους τύπους</p>
             <h2 id="gameHeading">Εξάσκηση και παιχνίδι τάξης</h2>
-            <p>Οι κάρτες δημιουργούνται μόνο από τα ρήματα που εντοπίζονται στα σχολικά βιβλία και διαθέτουν εκτεταμένο παράδειγμα κλίσης.</p>
+            <p>Οι κάρτες δημιουργούνται από καταχωρισμένα κλιτικά παραδείγματα λημμάτων που αντιστοιχίστηκαν στο σχολικό ευρετήριο. Δεν αποτελούν εξαντλητικά ελεγμένες σχολικές ασκήσεις.</p>
           </div>
           <div class="game-scoreboard" id="gameScoreboard">Σκορ 0/0 · Σερί 0</div>
         </div>
@@ -273,13 +273,13 @@
       </section>
       <section class="card guided-practice" id="guidedPractice" aria-labelledby="guidedPracticeHeading" hidden>
         <h2 id="guidedPracticeHeading">Στοχευμένη γραμματική εξάσκηση</h2>
-        <p>Παραγωγή ρηματικών τύπων από τα υπάρχοντα σχολικά παραδείγματα. Η αξιολόγηση αφορά τις καταχωρισμένες γραφές, όχι την εξαντλητική αποδοχή όλων των δυνατών τύπων.</p>
+        <p>Παραγωγή ρηματικών τύπων από τα καταχωρισμένα παραδείγματα. Η αξιολόγηση αφορά τις καταχωρισμένες γραφές, όχι την εξαντλητική αποδοχή όλων των δυνατών τύπων.</p>
         <div class="filter-grid">
           <label class="field-group"><span>Ερωτήσεις</span><select id="guidedCount"><option>10</option><option>20</option><option>30</option></select></label>
           <label class="field-group"><span>Χρόνος</span><select id="guidedTense"><option value="all">Όλοι</option><option value="present">Ενεστώτας</option><option value="imperfect">Παρατατικός</option><option value="future">Μέλλοντας</option><option value="aorist">Αόριστος</option><option value="perfect">Παρακείμενος</option><option value="pluperfect">Υπερσυντέλικος</option><option value="future perfect">Συντελεσμένος μέλλοντας</option></select></label>
           <label class="field-group"><span>Φωνή</span><select id="guidedVoice"><option value="all">Όλες</option><option value="active">Ενεργητική</option><option value="middle">Μέση</option><option value="passive">Παθητική</option><option value="middle/passive">Μέση / Παθητική</option></select></label>
           <label class="field-group"><span>Έγκλιση ή είδος τύπου</span><select id="guidedMood"><option value="all">Όλα</option><option value="indicative">Οριστική</option><option value="subjunctive">Υποτακτική</option><option value="optative">Ευκτική</option><option value="imperative">Προστακτική</option><option value="infinitive">Απαρέμφατο</option><option value="participle">Μετοχή</option></select></label>
-          <label class="field-group"><span>Ορθογραφία</span><select id="guidedStrict"><option value="loose">Ανοχή στα διακριτικά</option><option value="strict">Ακριβής πολυτονική γραφή</option></select></label>
+          <label class="field-group"><span>Ορθογραφία</span><select id="guidedStrict"><option value="strict">Ακριβής πολυτονική γραφή</option><option value="loose">Ανοχή σε τόνους και πνεύματα</option></select></label>
         </div>
         <p class="minor-note">Η σχολική πηγή επιλέγεται από το φίλτρο «Πηγή» της εξάσκησης παραπάνω.</p>
         <div class="guided-actions"><button type="button" id="guidedStart">Έναρξη συνεδρίας</button><button type="button" class="secondary-btn" id="guidedWorksheet" disabled>Λήψη φύλλου εργασίας</button><button type="button" class="secondary-btn" id="guidedReview" disabled>Επανάληψη λαθών</button></div>
@@ -299,15 +299,15 @@
         <h2 id="infoHeading">Πληροφορίες</h2>
         <div class="info-prose">
           <p>Η εφαρμογή οργανώνει το αρχαιοελληνικό ρήμα με αφετηρία τα σχολικά κείμενα της Α΄ Λυκείου. Η <strong>Αναγνώριση</strong> παραμένει ευρεία και μπορεί να αξιοποιεί το συμπληρωματικό σύνολο Kalos. Η <strong>Πλήρης κλίση</strong>, αντίθετα, περιορίζεται στα σχολικά λήμματα και προτιμά τα χειροκίνητα ή προ-Kalos παραδείγματα, ώστε να παρουσιάζονται πρόσωπα, αριθμοί, εγκλίσεις, φωνές, απαρέμφατα και μετοχές με συνεκτικό τρόπο.</p>
-          <p>Οι εμφανίσεις στα σχολικά βιβλία προέκυψαν από τα αρχαιοελληνικά τμήματα των συνημμένων PDF και αντιστοιχίζονται κατά την εκτέλεση με τον μορφολογικό δείκτη της εφαρμογής. Η συμπαγής σχολική βάση τεκμηριώνει την αντιστοίχιση σε επίπεδο εγχειριδίου, όχι την ακριβή σελίδα PDF. Η ετυμολογική πληροφορία διατυπώνεται συντηρητικά: εμφανίζεται ελεγμένη σημείωση από τα μεταδεδομένα ή ασφαλής μορφολογική ανάλυση σύνθετου ρήματος· δεν παράγονται υποθετικές ιστορικές ετυμολογίες.</p>
+          <p>Οι εμφανίσεις στα σχολικά βιβλία προέκυψαν από τα αρχαιοελληνικά τμήματα των συνημμένων PDF και αντιστοιχίζονται κατά την εκτέλεση με τον μορφολογικό δείκτη της εφαρμογής. Η συμπαγής σχολική βάση αποθηκεύει μόνο κλειδιά χωρίς διακριτικά και αντιστοιχίσεις σε επίπεδο εγχειριδίου. Δεν τεκμηριώνει την ακριβή γραφή, τη μορφολογική ανάλυση ή τη σελίδα. Η χρωματική επισήμανση σημαίνει αντιστοίχιση στο ευρετήριο, όχι φιλολογική επικύρωση. Η ετυμολογική πληροφορία διατυπώνεται συντηρητικά: εμφανίζεται ελεγμένη σημείωση από τα μεταδεδομένα ή ασφαλής μορφολογική ανάλυση σύνθετου ρήματος· δεν παράγονται υποθετικές ιστορικές ετυμολογίες.</p>
         </div>
         <div class="corpus-summary-grid" id="corpusSummary"></div>
       </section>
 
       <section class="card info-card">
-        <h3>Βασικές πηγές μορφολογικού ελέγχου</h3>
+        <h3>Πηγές αναφοράς για τον μορφολογικό έλεγχο</h3>
         <ul class="bibliography-list">
-          <li>Οικονόμου, Μ. Χ. <em>Γραμματική της Αρχαίας Ελληνικής</em>.</li>
+          <li>Οικονόμου, Μ. Χ. <a href="https://ebooks.edu.gr/ebooks/v/html/8547/2340/Grammatiki-Archaias-Ellinikis_Gymnasiou-Lykeiou_html-apli/index_02_16.html"><em>Γραμματική της Αρχαίας Ελληνικής Γλώσσας (Γυμνασίου – Λυκείου)</em></a>.</li>
           <li>Τζαρτζάνος, Α. Α. <em>Γραμματική της Αρχαίας Ελληνικής Γλώσσης</em>.</li>
           <li>Smyth, H. W. <em>Greek Grammar</em>.</li>
           <li>Veitch, W. <em>Greek Verbs, Irregular and Defective</em>.</li>
@@ -336,6 +336,7 @@
   <script src="data/agvl_completion_patch_2026_04_17.js" defer></script>
   <script src="data/agvl_stabilization_final_2026_04_17.js" defer></script>
   <script src="data/agvl_micro_patch_2026_04_17.js" defer></script>
+  <script src="data/school-grammar-corrections.js" defer></script>
   <script src="data/kalos_finite_manifest.js" defer></script>
   <script src="data/school_corpus_manifest.js" defer></script>
   <script src="data/school_corpus_packed_01.js" defer></script>
