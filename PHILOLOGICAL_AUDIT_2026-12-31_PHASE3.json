@@ -1,0 +1,4472 @@
+[
+  {
+    "id": 1,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καθίστημι",
+      "form": "καταστασεόμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 2,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καθίστημι",
+      "form": "καταστασούμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 3,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καθίστημι",
+      "form": "καταστασεομένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 4,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καθίστημι",
+      "form": "καταστασουμένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 5,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καθίστημι",
+      "form": "καταστασεόμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 6,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καθίστημι",
+      "form": "καταστασούμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 7,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐφίστημι",
+      "form": "ἐπιστασεόμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 8,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐφίστημι",
+      "form": "ἐπιστασούμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 9,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐφίστημι",
+      "form": "ἐπιστασεομένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 10,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐφίστημι",
+      "form": "ἐπιστασουμένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 11,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐφίστημι",
+      "form": "ἐπιστασεόμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 12,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐφίστημι",
+      "form": "ἐπιστασούμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 13,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "παρίστημι",
+      "form": "παραστασεόμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 14,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "παρίστημι",
+      "form": "παραστασούμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 15,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "παρίστημι",
+      "form": "παραστασεομένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 16,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "παρίστημι",
+      "form": "παραστασουμένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 17,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "παρίστημι",
+      "form": "παραστασεόμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 18,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "παρίστημι",
+      "form": "παραστασούμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 19,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐνίστημι",
+      "form": "ἐνστασεόμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 20,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐνίστημι",
+      "form": "ἐνστασούμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 21,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐνίστημι",
+      "form": "ἐνστασεομένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 22,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐνίστημι",
+      "form": "ἐνστασουμένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 23,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐνίστημι",
+      "form": "ἐνστασεόμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 24,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐνίστημι",
+      "form": "ἐνστασούμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 25,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐξίστημι",
+      "form": "ἐκστασεόμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 26,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐξίστημι",
+      "form": "ἐκστασούμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 27,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐξίστημι",
+      "form": "ἐκστασεομένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 28,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐξίστημι",
+      "form": "ἐκστασουμένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 29,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐξίστημι",
+      "form": "ἐκστασεόμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 30,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐξίστημι",
+      "form": "ἐκστασούμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 31,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "βραβεύω",
+      "form": "βραβεύων",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "masc"
+    },
+    "action": "deduplicate",
+    "target": null,
+    "source": "ΓΑΕ §187 / πίνακες δεύτερου κύκλου",
+    "reason": "Ο ίδιος τύπος υπάρχει σε πλήρη κλιτική εγγραφή."
+  },
+  {
+    "id": 32,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "βραβεύω",
+      "form": "βραβεύουσα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "fem"
+    },
+    "action": "deduplicate",
+    "target": null,
+    "source": "ΓΑΕ §187 / πίνακες δεύτερου κύκλου",
+    "reason": "Ο ίδιος τύπος υπάρχει σε πλήρη κλιτική εγγραφή."
+  },
+  {
+    "id": 33,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "βραβεύω",
+      "form": "βραβεύσων",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "active",
+      "gender": "masc"
+    },
+    "action": "deduplicate",
+    "target": null,
+    "source": "ΓΑΕ §187 / πίνακες δεύτερου κύκλου",
+    "reason": "Ο ίδιος τύπος υπάρχει σε πλήρη κλιτική εγγραφή."
+  },
+  {
+    "id": 34,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "βραβεύω",
+      "form": "βραβεύσουσα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "active",
+      "gender": "fem"
+    },
+    "action": "deduplicate",
+    "target": null,
+    "source": "ΓΑΕ §187 / πίνακες δεύτερου κύκλου",
+    "reason": "Ο ίδιος τύπος υπάρχει σε πλήρη κλιτική εγγραφή."
+  },
+  {
+    "id": 35,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "βραβεύω",
+      "form": "βραβεύσας",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "active",
+      "gender": "masc"
+    },
+    "action": "deduplicate",
+    "target": null,
+    "source": "ΓΑΕ §187 / πίνακες δεύτερου κύκλου",
+    "reason": "Ο ίδιος τύπος υπάρχει σε πλήρη κλιτική εγγραφή."
+  },
+  {
+    "id": 36,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "βραβεύω",
+      "form": "βραβεύσασα",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "active",
+      "gender": "fem"
+    },
+    "action": "deduplicate",
+    "target": null,
+    "source": "ΓΑΕ §187 / πίνακες δεύτερου κύκλου",
+    "reason": "Ο ίδιος τύπος υπάρχει σε πλήρη κλιτική εγγραφή."
+  },
+  {
+    "id": 37,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ξηραίνω",
+      "form": "ξηραίνων",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "masc"
+    },
+    "action": "deduplicate",
+    "target": null,
+    "source": "ΓΑΕ §187 / πίνακες δεύτερου κύκλου",
+    "reason": "Ο ίδιος τύπος υπάρχει σε πλήρη κλιτική εγγραφή."
+  },
+  {
+    "id": 38,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ξηραίνω",
+      "form": "ξηραίνουσα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "fem"
+    },
+    "action": "deduplicate",
+    "target": null,
+    "source": "ΓΑΕ §187 / πίνακες δεύτερου κύκλου",
+    "reason": "Ο ίδιος τύπος υπάρχει σε πλήρη κλιτική εγγραφή."
+  },
+  {
+    "id": 39,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀπόλλυμι",
+      "form": "ἀπολλύς",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "masc"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ἀπολλύς",
+      "voice": "active",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": true
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Τριτόκλιτη μετοχή σε -ύς, -ῦσα, -ύν: ρητό παράδειγμα ἀπόλλυμι (§187), αναλογική εφαρμογή στο ὄλλυμι."
+  },
+  {
+    "id": 40,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀπόλλυμι",
+      "form": "ἀπολλῦσα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ἀπολλῦσα",
+      "voice": "active",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": true
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Τριτόκλιτη μετοχή σε -ύς, -ῦσα, -ύν: ρητό παράδειγμα ἀπόλλυμι (§187), αναλογική εφαρμογή στο ὄλλυμι."
+  },
+  {
+    "id": 41,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀπόλλυμι",
+      "form": "ἀπολλυόν",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "ἀπολλύν",
+      "voice": "active",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": true
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Τριτόκλιτη μετοχή σε -ύς, -ῦσα, -ύν: ρητό παράδειγμα ἀπόλλυμι (§187), αναλογική εφαρμογή στο ὄλλυμι."
+  },
+  {
+    "id": 42,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ὄλλυμι",
+      "form": "ὀλλύς",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "masc"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ὀλλύς",
+      "voice": "active",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Τριτόκλιτη μετοχή σε -ύς, -ῦσα, -ύν: ρητό παράδειγμα ἀπόλλυμι (§187), αναλογική εφαρμογή στο ὄλλυμι."
+  },
+  {
+    "id": 43,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ὄλλυμι",
+      "form": "ὀλλῦσα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ὀλλῦσα",
+      "voice": "active",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Τριτόκλιτη μετοχή σε -ύς, -ῦσα, -ύν: ρητό παράδειγμα ἀπόλλυμι (§187), αναλογική εφαρμογή στο ὄλλυμι."
+  },
+  {
+    "id": 44,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ὄλλυμι",
+      "form": "ὀλλυόν",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "ὀλλύν",
+      "voice": "active",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Τριτόκλιτη μετοχή σε -ύς, -ῦσα, -ύν: ρητό παράδειγμα ἀπόλλυμι (§187), αναλογική εφαρμογή στο ὄλλυμι."
+  },
+  {
+    "id": 45,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "δοκέω",
+      "form": "δοκεόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 46,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "δοκέω",
+      "form": "δοκεόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 47,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀπολλύω",
+      "form": "ἀπολλύς",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Ασυμφωνία θεματικού λήμματος με αθέματη μετοχή· αβέβαιη αντιστοίχιση."
+  },
+  {
+    "id": 48,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀπολλύω",
+      "form": "ἀπολλῦσα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Ασυμφωνία θεματικού λήμματος με αθέματη μετοχή· αβέβαιη αντιστοίχιση."
+  },
+  {
+    "id": 49,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀπολλύω",
+      "form": "ἀπολλυόν",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Ασυμφωνία θεματικού λήμματος με αθέματη μετοχή· αβέβαιη αντιστοίχιση."
+  },
+  {
+    "id": 50,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καλέω",
+      "form": "καλεόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 51,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καλέω",
+      "form": "καλουμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "καλουμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συνηρημένος τύπος με κατάληξη δευτερόκλιτης μετοχής· σήμανση ενικού."
+  },
+  {
+    "id": 52,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καλέω",
+      "form": "καλεόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 53,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "αἰτέω",
+      "form": "αἰτέουσᾰ",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §187",
+    "reason": "Ασυναίρετη μορφή· οι συνηρημένοι σχολικοί τύποι υπάρχουν ήδη."
+  },
+  {
+    "id": 54,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀρκέω",
+      "form": "ἀρκέουσᾰ",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §187",
+    "reason": "Ασυναίρετη μορφή· οι συνηρημένοι σχολικοί τύποι υπάρχουν ήδη."
+  },
+  {
+    "id": 55,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "βιβρώσκω",
+      "form": "βεβρώς",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Σπάνιος/ποιητικός τύπος· διατηρείται στο μητρώο, χωρίς πλήρη σχολική ανάλυση."
+  },
+  {
+    "id": 56,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καθίστημι",
+      "form": "καταστασεόμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 57,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καθίστημι",
+      "form": "καταστασούμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 58,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καθίστημι",
+      "form": "καταστασεομένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 59,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καθίστημι",
+      "form": "καταστασουμένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 60,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καθίστημι",
+      "form": "καταστασεόμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 61,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καθίστημι",
+      "form": "καταστασούμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 62,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καταβαίνω",
+      "form": "καββάς",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "active",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Σπάνιος/ποιητικός τύπος· διατηρείται στο μητρώο, χωρίς πλήρη σχολική ανάλυση."
+  },
+  {
+    "id": 63,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "κομάω",
+      "form": "κομόων",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §187",
+    "reason": "Ασυναίρετος/ποιητικός τύπος· όχι τεκμηριωμένο σχολικό παράδειγμα."
+  },
+  {
+    "id": 64,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "κομάω",
+      "form": "κομῶν",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "masc"
+    },
+    "action": "complete",
+    "target": {
+      "form": "κομῶν",
+      "voice": "active",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Κανονική συναίρεση μετοχής -άω."
+  },
+  {
+    "id": 65,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "κομάω",
+      "form": "κομόωσα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §187",
+    "reason": "Ασυναίρετος/ποιητικός τύπος· όχι τεκμηριωμένο σχολικό παράδειγμα."
+  },
+  {
+    "id": 66,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "κομάω",
+      "form": "κομῶσα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "κομῶσα",
+      "voice": "active",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Κανονική συναίρεση μετοχής -άω."
+  },
+  {
+    "id": 67,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "κομάω",
+      "form": "κομοῦν",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "κομῶν",
+      "voice": "active",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Ουδέτερο σχολικού προτύπου -άω: -ῶν, όχι -οῦν."
+  },
+  {
+    "id": 68,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "κομάω",
+      "form": "κομόον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §187",
+    "reason": "Ασυναίρετος/ποιητικός τύπος· όχι τεκμηριωμένο σχολικό παράδειγμα."
+  },
+  {
+    "id": 69,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "μιαίνω",
+      "form": "μεμιασμένος",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "complete",
+    "target": {
+      "form": "μεμιασμένος",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Αποκατάσταση συμφωνίας γένους κατά §186· το θέμα προϋπήρχε."
+  },
+  {
+    "id": 70,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "μιαίνω",
+      "form": "μεμιασμένος",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "middle/passive",
+      "gender": "fem"
+    },
+    "action": "correct",
+    "target": {
+      "form": "μεμιασμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Αποκατάσταση συμφωνίας γένους κατά §186· το θέμα προϋπήρχε."
+  },
+  {
+    "id": 71,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "μιαίνω",
+      "form": "μεμιασμένος",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "μεμιασμένον",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Αποκατάσταση συμφωνίας γένους κατά §186· το θέμα προϋπήρχε."
+  },
+  {
+    "id": 72,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "παρίστημι",
+      "form": "παραστασεόμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 73,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "παρίστημι",
+      "form": "παραστασούμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 74,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "παρίστημι",
+      "form": "παραστασεομένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 75,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "παρίστημι",
+      "form": "παραστασουμένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 76,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "παρίστημι",
+      "form": "παραστασεόμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 77,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "παρίστημι",
+      "form": "παραστασούμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 78,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "περιτειχίζω",
+      "form": "περιτειχιζόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "correct",
+    "target": {
+      "form": "περιτειχιζόμενος",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 79,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "περιτειχίζω",
+      "form": "περιτειχιζομένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "correct",
+    "target": {
+      "form": "περιτειχιζομένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 80,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "περιτειχίζω",
+      "form": "περιτειχιζόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "περιτειχιζόμενον",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 81,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "περιτειχίζω",
+      "form": "περιτετειχικισμένος",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Αμφίβολο θέμα παρακειμένου -τειχικισ-· δεν διορθώνεται εικαστικά."
+  },
+  {
+    "id": 82,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "περιτειχίζω",
+      "form": "περιτετειχικισμένη",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Αμφίβολο θέμα παρακειμένου -τειχικισ-· δεν διορθώνεται εικαστικά."
+  },
+  {
+    "id": 83,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "περιτειχίζω",
+      "form": "περιτετειχικισμένον",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Αμφίβολο θέμα παρακειμένου -τειχικισ-· δεν διορθώνεται εικαστικά."
+  },
+  {
+    "id": 84,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "πολιοφυλακέω",
+      "form": "πολιοφυλακεόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 85,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "πολιοφυλακέω",
+      "form": "πολιοφυλακούμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "correct",
+    "target": {
+      "form": "πολιοφυλακούμενος",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 86,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "πολιοφυλακέω",
+      "form": "πολιοφυλακεομένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 87,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "πολιοφυλακέω",
+      "form": "πολιοφυλακουμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "correct",
+    "target": {
+      "form": "πολιοφυλακουμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 88,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "πολιοφυλακέω",
+      "form": "πολιοφυλακεόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 89,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "πολιοφυλακέω",
+      "form": "πολιοφυλακούμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "πολιοφυλακούμενον",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 90,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "πολιοφυλακέω",
+      "form": "πεπολιοφυλακημένος",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "correct",
+    "target": {
+      "form": "πεπολιοφυλακημένος",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 91,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "πολιοφυλακέω",
+      "form": "πεπολιοφυλακημένη",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "correct",
+    "target": {
+      "form": "πεπολιοφυλακημένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 92,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "πολιοφυλακέω",
+      "form": "πεπολιοφυλακημένον",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "πεπολιοφυλακημένον",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 93,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "σαμαίνω",
+      "form": "σαμαινόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Διαλεκτικό λήμμα και ασυμφωνία καταλήξεων· απαιτείται χωρίο."
+  },
+  {
+    "id": 94,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "σαμαίνω",
+      "form": "σαμαινομένα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Διαλεκτικό λήμμα και ασυμφωνία καταλήξεων· απαιτείται χωρίο."
+  },
+  {
+    "id": 95,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "σαμαίνω",
+      "form": "σαμαινόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Διαλεκτικό λήμμα και ασυμφωνία καταλήξεων· απαιτείται χωρίο."
+  },
+  {
+    "id": 96,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "σπαδονίζω",
+      "form": "σπαδονιζόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "correct",
+    "target": {
+      "form": "σπαδονιζόμενος",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 97,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "σπαδονίζω",
+      "form": "σπαδονιζομένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "correct",
+    "target": {
+      "form": "σπαδονιζομένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 98,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "σπαδονίζω",
+      "form": "σπαδονιζόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "σπαδονιζόμενον",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 99,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "σπαδονίζω",
+      "form": "ἐσπαδονισμένος",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "correct",
+    "target": {
+      "form": "ἐσπαδονισμένος",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 100,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "σπαδονίζω",
+      "form": "ἐσπαδονισμένη",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "correct",
+    "target": {
+      "form": "ἐσπαδονισμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 101,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "σπαδονίζω",
+      "form": "ἐσπαδονισμένον",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "ἐσπαδονισμένον",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 102,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τειχίζω",
+      "form": "τειχιζόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "correct",
+    "target": {
+      "form": "τειχιζόμενος",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 103,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τειχίζω",
+      "form": "τειχιζομένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "correct",
+    "target": {
+      "form": "τειχιζομένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 104,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τειχίζω",
+      "form": "τειχιζόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "τειχιζόμενον",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 105,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τειχίζω",
+      "form": "τετειχισμένος",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "correct",
+    "target": {
+      "form": "τετειχισμένος",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 106,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τειχίζω",
+      "form": "τετειχισμένη",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "correct",
+    "target": {
+      "form": "τετειχισμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 107,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τειχίζω",
+      "form": "τετειχισμένον",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "τετειχισμένον",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 108,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τειχοφυλακέω",
+      "form": "τειχοφυλακεόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 109,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τειχοφυλακέω",
+      "form": "τειχοφυλακούμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "correct",
+    "target": {
+      "form": "τειχοφυλακούμενος",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 110,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τειχοφυλακέω",
+      "form": "τειχοφυλακεομένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 111,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τειχοφυλακέω",
+      "form": "τειχοφυλακουμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "correct",
+    "target": {
+      "form": "τειχοφυλακουμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 112,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τειχοφυλακέω",
+      "form": "τειχοφυλακεόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 113,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τειχοφυλακέω",
+      "form": "τειχοφυλακούμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "τειχοφυλακούμενον",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 114,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τειχοφυλακέω",
+      "form": "τετειχοφυλακημένος",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "correct",
+    "target": {
+      "form": "τετειχοφυλακημένος",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 115,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τειχοφυλακέω",
+      "form": "τετειχοφυλακημένη",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "correct",
+    "target": {
+      "form": "τετειχοφυλακημένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 116,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τειχοφυλακέω",
+      "form": "τετειχοφυλακημένον",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "τετειχοφυλακημένον",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 117,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀπόλλυμι",
+      "form": "ἀπολλύς",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "masc"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ἀπολλύς",
+      "voice": "active",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": true
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Τριτόκλιτη μετοχή σε -ύς, -ῦσα, -ύν: ρητό παράδειγμα ἀπόλλυμι (§187), αναλογική εφαρμογή στο ὄλλυμι."
+  },
+  {
+    "id": 118,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀπόλλυμι",
+      "form": "ἀπολλῦσα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ἀπολλῦσα",
+      "voice": "active",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": true
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Τριτόκλιτη μετοχή σε -ύς, -ῦσα, -ύν: ρητό παράδειγμα ἀπόλλυμι (§187), αναλογική εφαρμογή στο ὄλλυμι."
+  },
+  {
+    "id": 119,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀπόλλυμι",
+      "form": "ἀπολλυόν",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "ἀπολλύν",
+      "voice": "active",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": true
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Τριτόκλιτη μετοχή σε -ύς, -ῦσα, -ύν: ρητό παράδειγμα ἀπόλλυμι (§187), αναλογική εφαρμογή στο ὄλλυμι."
+  },
+  {
+    "id": 120,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐνίστημι",
+      "form": "ἐνστασεόμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 121,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐνίστημι",
+      "form": "ἐνστασούμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 122,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐνίστημι",
+      "form": "ἐνστασεομένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 123,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐνίστημι",
+      "form": "ἐνστασουμένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 124,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐνίστημι",
+      "form": "ἐνστασεόμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 125,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐνίστημι",
+      "form": "ἐνστασούμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 126,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐξίστημι",
+      "form": "ἐκστασεόμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 127,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐξίστημι",
+      "form": "ἐκστασούμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 128,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐξίστημι",
+      "form": "ἐκστασεομένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 129,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐξίστημι",
+      "form": "ἐκστασουμένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 130,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐξίστημι",
+      "form": "ἐκστασεόμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 131,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐξίστημι",
+      "form": "ἐκστασούμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 132,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐφίστημι",
+      "form": "ἐπιστασεόμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 133,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐφίστημι",
+      "form": "ἐπιστασούμενος",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 134,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐφίστημι",
+      "form": "ἐπιστασεομένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 135,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐφίστημι",
+      "form": "ἐπιστασουμένα",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 136,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐφίστημι",
+      "form": "ἐπιστασεόμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 137,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐφίστημι",
+      "form": "ἐπιστασούμενον",
+      "kind": "participle",
+      "tense": "future",
+      "voice": "middle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Μη σχολικό θέμα μέλλοντα -στασε-/-στασου-· δεν επιβεβαιώθηκε το διαλεκτικό παράδειγμα."
+  },
+  {
+    "id": 138,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ὑποδέχομαι",
+      "form": "ὑπεδεγμένη",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "middle"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Αύξηση σε υποτιθέμενη μετοχή αορίστου και αμφίβολο θέμα."
+  },
+  {
+    "id": 139,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ὑποδέχομαι",
+      "form": "ὑπεδεγμένον",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "middle"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Αύξηση σε υποτιθέμενη μετοχή αορίστου και αμφίβολο θέμα."
+  },
+  {
+    "id": 140,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ὑποδέχομαι",
+      "form": "ὑπεδεγμένος",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "middle"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Αύξηση σε υποτιθέμενη μετοχή αορίστου και αμφίβολο θέμα."
+  },
+  {
+    "id": 141,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀδικέω",
+      "form": "ἀδικεόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 142,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀδικέω",
+      "form": "ἀδικουμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ἀδικουμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συνηρημένος τύπος με κατάληξη δευτερόκλιτης μετοχής· σήμανση ενικού."
+  },
+  {
+    "id": 143,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀδικέω",
+      "form": "ἀδικεόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 144,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀκολουθέω",
+      "form": "ἀκολουθεόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 145,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀκολουθέω",
+      "form": "ἀκολουθουμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ἀκολουθουμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συνηρημένος τύπος με κατάληξη δευτερόκλιτης μετοχής· σήμανση ενικού."
+  },
+  {
+    "id": 146,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀκολουθέω",
+      "form": "ἀκολουθεόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 147,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀγνοέω",
+      "form": "ἀγνοεόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 148,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀγνοέω",
+      "form": "ἀγνοουμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ἀγνοουμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συνηρημένος τύπος με κατάληξη δευτερόκλιτης μετοχής· σήμανση ενικού."
+  },
+  {
+    "id": 149,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀγνοέω",
+      "form": "ἀγνοεόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 150,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "βοάω",
+      "form": "βοαόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 151,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "βοάω",
+      "form": "βοωμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "βοωμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συνηρημένος τύπος με κατάληξη δευτερόκλιτης μετοχής· σήμανση ενικού."
+  },
+  {
+    "id": 152,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "βοάω",
+      "form": "βοαόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 153,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "βοηθέω",
+      "form": "βοηθεόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 154,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "βοηθέω",
+      "form": "βοηθουμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "correct",
+    "target": {
+      "form": "βοηθουμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συνηρημένος τύπος με κατάληξη δευτερόκλιτης μετοχής· σήμανση ενικού."
+  },
+  {
+    "id": 155,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "βοηθέω",
+      "form": "βοηθεόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 156,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "γελάω",
+      "form": "γελαόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 157,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "γελάω",
+      "form": "γελωμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "γελωμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συνηρημένος τύπος με κατάληξη δευτερόκλιτης μετοχής· σήμανση ενικού."
+  },
+  {
+    "id": 158,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "γελάω",
+      "form": "γελαόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 159,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "γεννάω",
+      "form": "γενναόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 160,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "γεννάω",
+      "form": "γεννωμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "γεννωμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συνηρημένος τύπος με κατάληξη δευτερόκλιτης μετοχής· σήμανση ενικού."
+  },
+  {
+    "id": 161,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "γεννάω",
+      "form": "γενναόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 162,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "δοκέω",
+      "form": "δοκεόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 163,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "δοκέω",
+      "form": "δοκεόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 164,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἠχέω",
+      "form": "ἠχεόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 165,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἠχέω",
+      "form": "ἠχουμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ἠχουμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συνηρημένος τύπος με κατάληξη δευτερόκλιτης μετοχής· σήμανση ενικού."
+  },
+  {
+    "id": 166,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἠχέω",
+      "form": "ἠχεόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 167,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἡσυχάζω",
+      "form": "ἡσυχαζόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "correct",
+    "target": {
+      "form": "ἡσυχαζόμενος",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 168,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἡσυχάζω",
+      "form": "ἡσυχαζομένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "correct",
+    "target": {
+      "form": "ἡσυχαζομένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 169,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἡσυχάζω",
+      "form": "ἡσυχαζόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "ἡσυχαζόμενον",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 170,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἡσυχάζω",
+      "form": "ἡσυχασμένος",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "correct",
+    "target": {
+      "form": "ἡσυχασμένος",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 171,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἡσυχάζω",
+      "form": "ἡσυχασμένη",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "correct",
+    "target": {
+      "form": "ἡσυχασμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 172,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἡσυχάζω",
+      "form": "ἡσυχασμένον",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "active",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "ἡσυχασμένον",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Καταλήξεις -μένος/-μένη/-μένον: μέση/παθητική φωνή, ενικός, όχι ενεργητική/πληθυντικός (§186)."
+  },
+  {
+    "id": 173,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἠθέω",
+      "form": "ἠθεόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 174,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἠθέω",
+      "form": "ἠθουμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ἠθουμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συνηρημένος τύπος με κατάληξη δευτερόκλιτης μετοχής· σήμανση ενικού."
+  },
+  {
+    "id": 175,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἠθέω",
+      "form": "ἠθεόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 176,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἠθολογέω",
+      "form": "ἠθολογεόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 177,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἠθολογέω",
+      "form": "ἠθολογουμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ἠθολογουμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συνηρημένος τύπος με κατάληξη δευτερόκλιτης μετοχής· σήμανση ενικού."
+  },
+  {
+    "id": 178,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἠθολογέω",
+      "form": "ἠθολογεόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 179,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "θεωρέω",
+      "form": "θεωρεόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 180,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "θεωρέω",
+      "form": "θεωρουμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "θεωρουμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συνηρημένος τύπος με κατάληξη δευτερόκλιτης μετοχής· σήμανση ενικού."
+  },
+  {
+    "id": 181,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "θεωρέω",
+      "form": "θεωρεόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 182,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καλέω",
+      "form": "καλεόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 183,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καλέω",
+      "form": "καλουμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "καλουμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συνηρημένος τύπος με κατάληξη δευτερόκλιτης μετοχής· σήμανση ενικού."
+  },
+  {
+    "id": 184,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "καλέω",
+      "form": "καλεόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 185,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ὄλλυμι",
+      "form": "ὀλλύς",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "masc"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ὀλλύς",
+      "voice": "active",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Τριτόκλιτη μετοχή σε -ύς, -ῦσα, -ύν: ρητό παράδειγμα ἀπόλλυμι (§187), αναλογική εφαρμογή στο ὄλλυμι."
+  },
+  {
+    "id": 186,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ὄλλυμι",
+      "form": "ὀλλῦσα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "fem"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ὀλλῦσα",
+      "voice": "active",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Τριτόκλιτη μετοχή σε -ύς, -ῦσα, -ύν: ρητό παράδειγμα ἀπόλλυμι (§187), αναλογική εφαρμογή στο ὄλλυμι."
+  },
+  {
+    "id": 187,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ὄλλυμι",
+      "form": "ὀλλυόν",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "gender": "neut"
+    },
+    "action": "correct",
+    "target": {
+      "form": "ὀλλύν",
+      "voice": "active",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Τριτόκλιτη μετοχή σε -ύς, -ῦσα, -ύν: ρητό παράδειγμα ἀπόλλυμι (§187), αναλογική εφαρμογή στο ὄλλυμι."
+  },
+  {
+    "id": 188,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τηρέω",
+      "form": "τηρεόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "number": "pl",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 189,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τηρέω",
+      "form": "τηρουμένη",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "number": "pl",
+      "gender": "fem"
+    },
+    "action": "correct",
+    "target": {
+      "form": "τηρουμένη",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "fem",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συνηρημένος τύπος με κατάληξη δευτερόκλιτης μετοχής· σήμανση ενικού."
+  },
+  {
+    "id": 190,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "τηρέω",
+      "form": "τηρεόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "number": "pl",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Ασυναίρετη μορφή· δεν πιστοποιήθηκε η συγκεκριμένη μορφή σε σχολική πηγή."
+  },
+  {
+    "id": 191,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "φαίνω",
+      "form": "φανάμενος",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "middle",
+      "mood": "participle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Ασυμφωνία θέματος και γένους ή αριθμού· δεν επιβεβαιώθηκε η διαλεκτική ανάλυση."
+  },
+  {
+    "id": 192,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "φαίνω",
+      "form": "φαναμένα",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "middle",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Ασυμφωνία θέματος και γένους ή αριθμού· δεν επιβεβαιώθηκε η διαλεκτική ανάλυση."
+  },
+  {
+    "id": 193,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "φαίνω",
+      "form": "φανάμενον",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "middle",
+      "mood": "participle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Ασυμφωνία θέματος και γένους ή αριθμού· δεν επιβεβαιώθηκε η διαλεκτική ανάλυση."
+  },
+  {
+    "id": 194,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "φαίνω",
+      "form": "πεφασμένα",
+      "kind": "participle",
+      "tense": "perfect",
+      "voice": "middle/passive",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Ασυμφωνία θέματος και γένους ή αριθμού· δεν επιβεβαιώθηκε η διαλεκτική ανάλυση."
+  },
+  {
+    "id": 195,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ϝέχω",
+      "form": "ϝέχων",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Διαλεκτική γραφή με δίγαμμα· δεν τεκμηριώθηκε συγκεκριμένη ανάλυση."
+  },
+  {
+    "id": 196,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ϝέχω",
+      "form": "ϝεχόμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "mood": "participle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Διαλεκτική γραφή με δίγαμμα· δεν τεκμηριώθηκε συγκεκριμένη ανάλυση."
+  },
+  {
+    "id": 197,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ϝέχω",
+      "form": "ϝεχόνσα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Διαλεκτική γραφή με δίγαμμα· δεν τεκμηριώθηκε συγκεκριμένη ανάλυση."
+  },
+  {
+    "id": 198,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ϝέχω",
+      "form": "ϝεχομένα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Διαλεκτική γραφή με δίγαμμα· δεν τεκμηριώθηκε συγκεκριμένη ανάλυση."
+  },
+  {
+    "id": 199,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ϝέχω",
+      "form": "ϝέχον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Διαλεκτική γραφή με δίγαμμα· δεν τεκμηριώθηκε συγκεκριμένη ανάλυση."
+  },
+  {
+    "id": 200,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ϝέχω",
+      "form": "ϝεχόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "mood": "participle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Διαλεκτική γραφή με δίγαμμα· δεν τεκμηριώθηκε συγκεκριμένη ανάλυση."
+  },
+  {
+    "id": 201,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ϝέχω",
+      "form": "ϝέξας",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Διαλεκτική γραφή με δίγαμμα· δεν τεκμηριώθηκε συγκεκριμένη ανάλυση."
+  },
+  {
+    "id": 202,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ϝέχω",
+      "form": "ϝεξάμενος",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "middle",
+      "mood": "participle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Διαλεκτική γραφή με δίγαμμα· δεν τεκμηριώθηκε συγκεκριμένη ανάλυση."
+  },
+  {
+    "id": 203,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ϝέχω",
+      "form": "ϝεξένσα",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Διαλεκτική γραφή με δίγαμμα· δεν τεκμηριώθηκε συγκεκριμένη ανάλυση."
+  },
+  {
+    "id": 204,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ϝέχω",
+      "form": "ϝεξαμένα",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "middle",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Διαλεκτική γραφή με δίγαμμα· δεν τεκμηριώθηκε συγκεκριμένη ανάλυση."
+  },
+  {
+    "id": 205,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ϝέχω",
+      "form": "ϝέξαν",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Διαλεκτική γραφή με δίγαμμα· δεν τεκμηριώθηκε συγκεκριμένη ανάλυση."
+  },
+  {
+    "id": 206,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ϝέχω",
+      "form": "ϝεξάμενον",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "middle",
+      "mood": "participle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Διαλεκτική γραφή με δίγαμμα· δεν τεκμηριώθηκε συγκεκριμένη ανάλυση."
+  },
+  {
+    "id": 207,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ναιετάω",
+      "form": "ναιετόωσα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §187",
+    "reason": "Ποιητική/ασυναίρετη μορφή, δεν επιβεβαιώθηκε σχολική ανάλυση."
+  },
+  {
+    "id": 208,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ναιετάω",
+      "form": "ναιετῶν",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "masc"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ναιετῶν",
+      "voice": "active",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συναίρεση -άω, αρσενικό και ουδέτερο -ῶν· αναλογικά."
+  },
+  {
+    "id": 209,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ναιετάω",
+      "form": "ναιετῶν",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "neut"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ναιετῶν",
+      "voice": "active",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συναίρεση -άω, αρσενικό και ουδέτερο -ῶν· αναλογικά."
+  },
+  {
+    "id": 210,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "κιχάνω",
+      "form": "κιχείς",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Αμφίβολη διάκριση χρόνου και λήμματος κιχάνω/κίχημι."
+  },
+  {
+    "id": 211,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "κιχάνω",
+      "form": "κιχέσσα",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Αμφίβολη διάκριση χρόνου και λήμματος κιχάνω/κίχημι."
+  },
+  {
+    "id": 212,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "κιχάνω",
+      "form": "κιχέν",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Αμφίβολη διάκριση χρόνου και λήμματος κιχάνω/κίχημι."
+  },
+  {
+    "id": 213,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἀγρέω",
+      "form": "ἀγρῶσα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Θηλυκό -ῶσα δεν συμφωνεί με τη σχολική συναίρεση -έω."
+  },
+  {
+    "id": 214,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "λατρείω",
+      "form": "λατρείων",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Αμφίβολο διαλεκτικό θέμα/κατάληξη (ιδίως -όμενορ)."
+  },
+  {
+    "id": 215,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "λατρείω",
+      "form": "λατρειόμενορ",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "mood": "participle",
+      "gender": "masc"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Αμφίβολο διαλεκτικό θέμα/κατάληξη (ιδίως -όμενορ)."
+  },
+  {
+    "id": 216,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "λατρείω",
+      "form": "λατρειῶσα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Αμφίβολο διαλεκτικό θέμα/κατάληξη (ιδίως -όμενορ)."
+  },
+  {
+    "id": 217,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "λατρείω",
+      "form": "λατρειομένα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Αμφίβολο διαλεκτικό θέμα/κατάληξη (ιδίως -όμενορ)."
+  },
+  {
+    "id": 218,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "λατρείω",
+      "form": "λατρεῖον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Αμφίβολο διαλεκτικό θέμα/κατάληξη (ιδίως -όμενορ)."
+  },
+  {
+    "id": 219,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "λατρείω",
+      "form": "λατρειόμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "mood": "participle",
+      "gender": "neut"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §§185–187 (όρια σχολικού προτύπου)",
+    "reason": "Αμφίβολο διαλεκτικό θέμα/κατάληξη (ιδίως -όμενορ)."
+  },
+  {
+    "id": 220,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐξαγρέω",
+      "form": "ἐξαγρῶν",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "masc"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ἐξαγρῶν",
+      "voice": "active",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συναίρεση -έω: αρσενικό -ῶν, ουδέτερο -οῦν."
+  },
+  {
+    "id": 221,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐξαγρέω",
+      "form": "ἐξαγρῶσα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §187",
+    "reason": "Θηλυκό -ῶσα ασύμβατο με τη σχολική συναίρεση -έω."
+  },
+  {
+    "id": 222,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "ἐξαγρέω",
+      "form": "ἐξαγροῦν",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "active",
+      "mood": "participle",
+      "gender": "neut"
+    },
+    "action": "complete",
+    "target": {
+      "form": "ἐξαγροῦν",
+      "voice": "active",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Συναίρεση -έω: αρσενικό -ῶν, ουδέτερο -οῦν."
+  },
+  {
+    "id": 223,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "λακέω",
+      "form": "λακούμενος",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "mood": "participle",
+      "gender": "masc"
+    },
+    "action": "complete",
+    "target": {
+      "form": "λακούμενος",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Δευτερόκλιτη μετοχή σε -μενος/-μενον· αναλογική σήμανση."
+  },
+  {
+    "id": 224,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "λακέω",
+      "form": "λακουμένα",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Κατάληξη -μένα: αμφισημία διαλεκτικού θηλυκού ή ουδετέρου πληθυντικού."
+  },
+  {
+    "id": 225,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "λακέω",
+      "form": "λακούμενον",
+      "kind": "participle",
+      "tense": "present",
+      "voice": "middle/passive",
+      "mood": "participle",
+      "gender": "neut"
+    },
+    "action": "complete",
+    "target": {
+      "form": "λακούμενον",
+      "voice": "middle/passive",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Δευτερόκλιτη μετοχή σε -μενος/-μενον· αναλογική σήμανση."
+  },
+  {
+    "id": 226,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "λακέω",
+      "form": "λακησάμενος",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "middle",
+      "mood": "participle",
+      "gender": "masc"
+    },
+    "action": "complete",
+    "target": {
+      "form": "λακησάμενος",
+      "voice": "middle",
+      "number": "sg",
+      "gender": "masc",
+      "cases": [
+        "nom"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Δευτερόκλιτη μετοχή σε -μενος/-μενον· αναλογική σήμανση."
+  },
+  {
+    "id": 227,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "λακέω",
+      "form": "λακησαμένα",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "middle",
+      "mood": "participle",
+      "gender": "fem"
+    },
+    "action": "quarantine",
+    "target": null,
+    "source": "ΓΑΕ §186",
+    "reason": "Κατάληξη -μένα: αμφισημία διαλεκτικού θηλυκού ή ουδετέρου πληθυντικού."
+  },
+  {
+    "id": 228,
+    "original": {
+      "issue": "incompleteParticiple",
+      "lemma": "λακέω",
+      "form": "λακησάμενον",
+      "kind": "participle",
+      "tense": "aorist",
+      "voice": "middle",
+      "mood": "participle",
+      "gender": "neut"
+    },
+    "action": "complete",
+    "target": {
+      "form": "λακησάμενον",
+      "voice": "middle",
+      "number": "sg",
+      "gender": "neut",
+      "cases": [
+        "nom",
+        "acc",
+        "voc"
+      ],
+      "school": false
+    },
+    "source": "ΓΑΕ §§185–187",
+    "reason": "Δευτερόκλιτη μετοχή σε -μενος/-μενον· αναλογική σήμανση."
+  }
+]

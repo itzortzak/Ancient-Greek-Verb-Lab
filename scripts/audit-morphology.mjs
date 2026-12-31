@@ -11,7 +11,7 @@ for(const [,file] of html.matchAll(/<script src="(data\/[^"]+)"/g)){
 }
 fs.closeSync(changeLog);
 const unresolved=fs.openSync('morphology-unresolved.jsonl','w');
-const report={paradigms:{},issues:{},kalos:{},fixtures:[],completion:w.AGVLSchoolMorphology?.stats,completionExamples:w.AGVLSchoolMorphology?.examples};
+const report={paradigms:{},issues:{},kalos:{},fixtures:[],residual:w.AGVLResidualReview,completion:w.AGVLSchoolMorphology?.stats,completionExamples:w.AGVLSchoolMorphology?.examples};
 const flags=report.issues;
 const flag=(code,e)=>{const entry=flags[code]||={count:0,examples:[]};entry.count++;if(entry.examples.length<8)entry.examples.push(e);fs.writeSync(unresolved,JSON.stringify({issue:code,...e})+'\n');};
 const allowed={
@@ -114,7 +114,13 @@ fixture('ἑλκύω','ἑλκύσθαι',{kind:'infinitive',tense:'perfect',voi
 for(const l of ['αἰτέω','ἀρκέω'])assert.ok(all(l).every(e=>!e.form.normalize('NFD').replace(/\p{M}/gu,'').includes('ποι')),l+' foreign template');
 assert.ok(report.completion.completedByTriplet>49000);
 assert.ok(report.completion.schoolSlotsAdded>1600);
-assert.ok(report.issues.incompleteParticiple.count<250);
+assert.ok(!report.issues.incompleteParticiple);
+assert.equal(report.residual.processed,228);
+part("ἀπόλλυμι","ἀπολλύν","present","active","neut","sg","nom");
+fixture("ἀπόλλυμι","ἀπολλυόν",{kind:"participle"},false);
+part("μιαίνω","μεμιασμένη","perfect","middle/passive","fem","sg","nom");
+part("τειχίζω","τειχιζόμενος","present","middle/passive","masc","sg","nom");
+fixture("ϝέχω","ϝέχων",{kind:"participle"},false);
 assert.ok(report.completion.correctedParticipleNumber>=3492);
 part('βραβεύω','βραβεῦον','present','active','neut','sg','nom');
 part('ξηραίνω','ξηραῖνον','present','active','neut','sg','nom');
@@ -130,5 +136,5 @@ assert.ok(!report.issues.personNumberMismatch);
 fixture('βάπτω','βεβαμμένοι εἰσί',{kind:'finite',person:'3pl',number:'pl'});
 fixture('ποιέω','ποιοῦμενος',{kind:'participle',tense:'present',voice:'middle/passive',gender:'masc',number:'sg',case:'nom'},false);
 fs.writeFileSync('morphology-inventory.json',JSON.stringify(report,null,2)+'\n');
-console.log(JSON.stringify({paradigms:report.paradigms,issues:Object.fromEntries(Object.entries(flags).map(([k,v])=>[k,v.count])),kalos:report.kalos,completion:report.completion,fixtures:report.fixtures.length},null,2));
+console.log(JSON.stringify({paradigms:report.paradigms,issues:Object.fromEntries(Object.entries(flags).map(([k,v])=>[k,v.count])),kalos:report.kalos,completion:report.completion,residual:report.residual,fixtures:report.fixtures.length},null,2));
 console.log('Structural scan and targeted grammar fixtures PASS; philological certification NOT implied.');

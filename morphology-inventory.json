@@ -1,0 +1,1532 @@
+{
+  "paradigms": {
+    "MANUAL_PARADIGMS": {
+      "lemmas": 170,
+      "rows": 36390,
+      "kinds": {
+        "finite": 18854,
+        "infinitive": 935,
+        "participle": 16601
+      }
+    },
+    "GENERATED_PARADIGMS": {
+      "lemmas": 2232,
+      "rows": 553811,
+      "kinds": {
+        "finite": 423781,
+        "infinitive": 17690,
+        "participle": 112340
+      }
+    }
+  },
+  "issues": {},
+  "kalos": {
+    "form_index_bucket_": {
+      "files": 128,
+      "keys": 2684487,
+      "rows": 3323313,
+      "invalid": 0
+    },
+    "lemma_bucket_": {
+      "files": 128,
+      "keys": 11515,
+      "rows": 3323313,
+      "invalid": 0
+    }
+  },
+  "fixtures": [
+    {
+      "lemma": "ἔρχομαι",
+      "form": "ἐλθέ",
+      "criteria": {
+        "kind": "finite",
+        "tense": "aorist",
+        "voice": "active",
+        "mood": "imperative",
+        "person": "2sg",
+        "number": "sg"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "εὑρίσκω",
+      "form": "εὑρέ",
+      "criteria": {
+        "kind": "finite",
+        "tense": "aorist",
+        "voice": "active",
+        "mood": "imperative",
+        "person": "2sg",
+        "number": "sg"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λαμβάνω",
+      "form": "λαβέ",
+      "criteria": {
+        "kind": "finite",
+        "tense": "aorist",
+        "voice": "active",
+        "mood": "imperative",
+        "person": "2sg",
+        "number": "sg"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λέγω",
+      "form": "εἰπέ",
+      "criteria": {
+        "kind": "finite",
+        "tense": "aorist",
+        "voice": "active",
+        "mood": "imperative",
+        "person": "2sg",
+        "number": "sg"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "ὁράω",
+      "form": "ἰδέ",
+      "criteria": {
+        "kind": "finite",
+        "tense": "aorist",
+        "voice": "active",
+        "mood": "imperative",
+        "person": "2sg",
+        "number": "sg"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "εὑρίσκω",
+      "form": "εὕρε",
+      "criteria": {
+        "kind": "finite",
+        "tense": "aorist",
+        "voice": "active",
+        "mood": "imperative",
+        "person": "2sg",
+        "number": "sg"
+      },
+      "expected": false,
+      "present": false
+    },
+    {
+      "lemma": "λέγω",
+      "form": "εἰπεῖν",
+      "criteria": {
+        "kind": "infinitive",
+        "tense": "aorist",
+        "voice": "active"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λέγω",
+      "form": "εἰπεῖν",
+      "criteria": {
+        "kind": "infinitive",
+        "tense": "aorist",
+        "voice": "passive"
+      },
+      "expected": false,
+      "present": false
+    },
+    {
+      "lemma": "λέγω",
+      "form": "λεχθῆναι",
+      "criteria": {
+        "kind": "infinitive",
+        "tense": "aorist",
+        "voice": "passive"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "εἰμί",
+      "form": "ἔστων",
+      "criteria": {
+        "kind": "finite",
+        "tense": "present",
+        "voice": "active",
+        "mood": "imperative",
+        "person": "3pl",
+        "number": "pl"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "εἰμί",
+      "form": "ἔστωσαν",
+      "criteria": {
+        "kind": "finite",
+        "tense": "present",
+        "voice": "active",
+        "mood": "imperative",
+        "person": "3pl",
+        "number": "pl"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "εἰμί",
+      "form": "ὄντων",
+      "criteria": {
+        "kind": "finite",
+        "tense": "present",
+        "voice": "active",
+        "mood": "imperative",
+        "person": "3pl",
+        "number": "pl"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "εἰμί",
+      "form": "ὂντων",
+      "criteria": {
+        "kind": "finite",
+        "tense": "present",
+        "voice": "active",
+        "mood": "imperative",
+        "person": "3pl",
+        "number": "pl"
+      },
+      "expected": false,
+      "present": false
+    },
+    {
+      "lemma": "ἔρχομαι",
+      "form": "ἐλθεῖν",
+      "criteria": {
+        "kind": "infinitive",
+        "tense": "aorist",
+        "voice": "active"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λαμβάνω",
+      "form": "λαβεῖν",
+      "criteria": {
+        "kind": "infinitive",
+        "tense": "aorist",
+        "voice": "active"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "μανθάνω",
+      "form": "μαθεῖν",
+      "criteria": {
+        "kind": "infinitive",
+        "tense": "aorist",
+        "voice": "active"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "ὁράω",
+      "form": "ἰδεῖν",
+      "criteria": {
+        "kind": "infinitive",
+        "tense": "aorist",
+        "voice": "active"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λύω",
+      "form": "λύω",
+      "criteria": {
+        "kind": "finite",
+        "tense": "present",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "1sg",
+        "number": "sg"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λύω",
+      "form": "ἔλυον",
+      "criteria": {
+        "kind": "finite",
+        "tense": "imperfect",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "1sg",
+        "number": "sg"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λύω",
+      "form": "λύσω",
+      "criteria": {
+        "kind": "finite",
+        "tense": "future",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "1sg",
+        "number": "sg"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λύω",
+      "form": "ἔλυσα",
+      "criteria": {
+        "kind": "finite",
+        "tense": "aorist",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "1sg",
+        "number": "sg"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λύω",
+      "form": "λέλυκα",
+      "criteria": {
+        "kind": "finite",
+        "tense": "perfect",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "1sg",
+        "number": "sg"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λύω",
+      "form": "ἐλελύκειν",
+      "criteria": {
+        "kind": "finite",
+        "tense": "pluperfect",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "1sg",
+        "number": "sg"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λύω",
+      "form": "ἐλύθην",
+      "criteria": {
+        "kind": "finite",
+        "tense": "aorist",
+        "voice": "passive",
+        "mood": "indicative",
+        "person": "1sg",
+        "number": "sg"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λύω",
+      "form": "λύοντος",
+      "criteria": {
+        "kind": "participle",
+        "tense": "present",
+        "voice": "active",
+        "gender": "masc",
+        "number": "sg",
+        "case": "gen"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λύω",
+      "form": "λυούσῃ",
+      "criteria": {
+        "kind": "participle",
+        "tense": "present",
+        "voice": "active",
+        "gender": "fem",
+        "number": "sg",
+        "case": "dat"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λύω",
+      "form": "λῦον",
+      "criteria": {
+        "kind": "participle",
+        "tense": "present",
+        "voice": "active",
+        "gender": "neut",
+        "number": "sg",
+        "case": "acc"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λύω",
+      "form": "λυσάντων",
+      "criteria": {
+        "kind": "participle",
+        "tense": "aorist",
+        "voice": "active",
+        "gender": "masc",
+        "number": "pl",
+        "case": "gen"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λύω",
+      "form": "λυθεῖσαι",
+      "criteria": {
+        "kind": "participle",
+        "tense": "aorist",
+        "voice": "passive",
+        "gender": "fem",
+        "number": "pl",
+        "case": "nom"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λύω",
+      "form": "λελυκυιῶν",
+      "criteria": {
+        "kind": "participle",
+        "tense": "perfect",
+        "voice": "active",
+        "gender": "fem",
+        "number": "pl",
+        "case": "gen"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λύω",
+      "form": "λελυμένων",
+      "criteria": {
+        "kind": "participle",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "gender": "masc",
+        "number": "pl",
+        "case": "gen"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "εἰμί",
+      "form": "ὄντοιν",
+      "criteria": {
+        "kind": "participle",
+        "tense": "present",
+        "voice": "active",
+        "gender": "neut",
+        "number": "du",
+        "case": "dat"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "δίδωμι",
+      "form": "διδούσης",
+      "criteria": {
+        "kind": "participle",
+        "tense": "present",
+        "voice": "active",
+        "gender": "fem",
+        "number": "sg",
+        "case": "gen"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "λαμβάνω",
+      "form": "λαβόντων",
+      "criteria": {
+        "kind": "participle",
+        "tense": "aorist",
+        "voice": "active",
+        "gender": "masc",
+        "number": "pl",
+        "case": "gen"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "τιμάω",
+      "form": "τιμῶντος",
+      "criteria": {
+        "kind": "participle",
+        "tense": "present",
+        "voice": "active",
+        "gender": "masc",
+        "number": "sg",
+        "case": "gen"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "ποιέω",
+      "form": "ποιούμενος",
+      "criteria": {
+        "kind": "participle",
+        "tense": "present",
+        "voice": "middle/passive",
+        "gender": "masc",
+        "number": "sg",
+        "case": "nom"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "αἰτέω",
+      "form": "αἰτοῦντος",
+      "criteria": {
+        "kind": "participle",
+        "tense": "present",
+        "voice": "active",
+        "gender": "masc",
+        "number": "sg",
+        "case": "gen"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "ἀρκέω",
+      "form": "ἀρκοῦντος",
+      "criteria": {
+        "kind": "participle",
+        "tense": "present",
+        "voice": "active",
+        "gender": "masc",
+        "number": "sg",
+        "case": "gen"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "βραβεύω",
+      "form": "βραβεύομεν",
+      "criteria": {
+        "kind": "finite",
+        "person": "1pl",
+        "number": "pl"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "βραβεύω",
+      "form": "βεβραβευμένοι ὦμεν",
+      "criteria": {
+        "kind": "finite",
+        "person": "1pl",
+        "number": "pl"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "εἴσομαι",
+      "form": "εἴσομαι",
+      "criteria": {
+        "kind": "finite",
+        "tense": "future",
+        "mood": "subjunctive"
+      },
+      "expected": false,
+      "present": false
+    },
+    {
+      "lemma": "ἑλκύω",
+      "form": "ἑλκύσθαι",
+      "criteria": {
+        "kind": "infinitive",
+        "tense": "perfect",
+        "voice": "middle/passive"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "ἀπόλλυμι",
+      "form": "ἀπολλύν",
+      "criteria": {
+        "kind": "participle",
+        "tense": "present",
+        "voice": "active",
+        "gender": "neut",
+        "number": "sg",
+        "case": "nom"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "ἀπόλλυμι",
+      "form": "ἀπολλυόν",
+      "criteria": {
+        "kind": "participle"
+      },
+      "expected": false,
+      "present": false
+    },
+    {
+      "lemma": "μιαίνω",
+      "form": "μεμιασμένη",
+      "criteria": {
+        "kind": "participle",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "gender": "fem",
+        "number": "sg",
+        "case": "nom"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "τειχίζω",
+      "form": "τειχιζόμενος",
+      "criteria": {
+        "kind": "participle",
+        "tense": "present",
+        "voice": "middle/passive",
+        "gender": "masc",
+        "number": "sg",
+        "case": "nom"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "ϝέχω",
+      "form": "ϝέχων",
+      "criteria": {
+        "kind": "participle"
+      },
+      "expected": false,
+      "present": false
+    },
+    {
+      "lemma": "βραβεύω",
+      "form": "βραβεῦον",
+      "criteria": {
+        "kind": "participle",
+        "tense": "present",
+        "voice": "active",
+        "gender": "neut",
+        "number": "sg",
+        "case": "nom"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "ξηραίνω",
+      "form": "ξηραῖνον",
+      "criteria": {
+        "kind": "participle",
+        "tense": "present",
+        "voice": "active",
+        "gender": "neut",
+        "number": "sg",
+        "case": "nom"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "βραβεύω",
+      "form": "βουλεῦον",
+      "criteria": {
+        "kind": "participle"
+      },
+      "expected": false,
+      "present": false
+    },
+    {
+      "lemma": "ξηραίνω",
+      "form": "σημαῖνον",
+      "criteria": {
+        "kind": "participle"
+      },
+      "expected": false,
+      "present": false
+    },
+    {
+      "lemma": "τύπτω",
+      "form": "τετυμμένος",
+      "criteria": {
+        "kind": "participle",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "gender": "masc",
+        "number": "sg",
+        "case": "nom"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "τύπτω",
+      "form": "τετυμμένος",
+      "criteria": {
+        "kind": "participle",
+        "number": "pl"
+      },
+      "expected": false,
+      "present": false
+    },
+    {
+      "lemma": "βάπτω",
+      "form": "βεβαμμένοι εἰσί",
+      "criteria": {
+        "kind": "finite",
+        "person": "3pl",
+        "number": "pl"
+      },
+      "expected": true,
+      "present": true
+    },
+    {
+      "lemma": "ποιέω",
+      "form": "ποιοῦμενος",
+      "criteria": {
+        "kind": "participle",
+        "tense": "present",
+        "voice": "middle/passive",
+        "gender": "masc",
+        "number": "sg",
+        "case": "nom"
+      },
+      "expected": false,
+      "present": false
+    }
+  ],
+  "residual": {
+    "processed": 228,
+    "complete": 31,
+    "correct": 42,
+    "deduplicate": 8,
+    "quarantine": 147,
+    "added": 153
+  },
+  "completion": {
+    "quarantined": 4391,
+    "quarantinedForeignTemplate": 610,
+    "quarantinedDetachedAuxiliary": 3780,
+    "quarantinedAnnotation": 1,
+    "correctedPerson": 9706,
+    "correctedAlias": 49,
+    "correctedFutureMood": 6,
+    "completedVoice": 80,
+    "completedByDuplicate": 73,
+    "completedByTriplet": 53577,
+    "correctedParticipleNumber": 3492,
+    "inferredSlots": 116358,
+    "schoolSlotsAdded": 2137,
+    "schoolSlotsConfirmed": 50
+  },
+  "completionExamples": {
+    "quarantined": [
+      {
+        "lemma": "καθίστημι",
+        "form": "εἶμεν",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "1pl",
+        "number": "pl"
+      },
+      {
+        "lemma": "καθίστημι",
+        "form": "εἶτε",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "2pl",
+        "number": "pl"
+      },
+      {
+        "lemma": "καθίστημι",
+        "form": "εἶεν",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "3pl",
+        "number": "pl"
+      },
+      {
+        "lemma": "ἐφίστημι",
+        "form": "εἶμεν",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "1pl",
+        "number": "pl"
+      },
+      {
+        "lemma": "ἐφίστημι",
+        "form": "εἶτε",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "2pl",
+        "number": "pl"
+      },
+      {
+        "lemma": "ἐφίστημι",
+        "form": "εἶεν",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "3pl",
+        "number": "pl"
+      },
+      {
+        "lemma": "παρίστημι",
+        "form": "εἶμεν",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "1pl",
+        "number": "pl"
+      },
+      {
+        "lemma": "παρίστημι",
+        "form": "εἶτε",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "2pl",
+        "number": "pl"
+      }
+    ],
+    "quarantinedDetachedAuxiliary": [
+      {
+        "lemma": "καθίστημι",
+        "form": "εἶμεν",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "1pl",
+        "number": "pl"
+      },
+      {
+        "lemma": "καθίστημι",
+        "form": "εἶτε",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "2pl",
+        "number": "pl"
+      },
+      {
+        "lemma": "καθίστημι",
+        "form": "εἶεν",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "3pl",
+        "number": "pl"
+      },
+      {
+        "lemma": "ἐφίστημι",
+        "form": "εἶμεν",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "1pl",
+        "number": "pl"
+      },
+      {
+        "lemma": "ἐφίστημι",
+        "form": "εἶτε",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "2pl",
+        "number": "pl"
+      },
+      {
+        "lemma": "ἐφίστημι",
+        "form": "εἶεν",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "3pl",
+        "number": "pl"
+      },
+      {
+        "lemma": "παρίστημι",
+        "form": "εἶμεν",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "1pl",
+        "number": "pl"
+      },
+      {
+        "lemma": "παρίστημι",
+        "form": "εἶτε",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "mood": "optative",
+        "person": "2pl",
+        "number": "pl"
+      }
+    ],
+    "completedVoice": [
+      {
+        "lemma": "ἑλκύω",
+        "form": "ἑλκύσθαι",
+        "tense": "perfect"
+      },
+      {
+        "lemma": "ἑλκύω",
+        "form": "ἡλκύσθαι",
+        "tense": "perfect"
+      },
+      {
+        "lemma": "ἑλκύω",
+        "form": "ἑλκυσμένος",
+        "tense": "perfect",
+        "gender": "masc"
+      },
+      {
+        "lemma": "ἑλκύω",
+        "form": "ἡλκυσμένος",
+        "tense": "perfect",
+        "gender": "masc"
+      },
+      {
+        "lemma": "ἑλκύω",
+        "form": "ἑλκυσμένη",
+        "tense": "perfect",
+        "gender": "fem"
+      },
+      {
+        "lemma": "ἑλκύω",
+        "form": "ἡλκυσμένη",
+        "tense": "perfect",
+        "gender": "fem"
+      },
+      {
+        "lemma": "ἑλκύω",
+        "form": "ἑλκυσμένον",
+        "tense": "perfect",
+        "gender": "neut"
+      },
+      {
+        "lemma": "ἑλκύω",
+        "form": "ἡλκυσμένον",
+        "tense": "perfect",
+        "gender": "neut"
+      }
+    ],
+    "correctedPerson": [
+      {
+        "lemma": "βραβεύω",
+        "form": "βραβεύομεν",
+        "tense": "present",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "1sg",
+        "number": "pl"
+      },
+      {
+        "lemma": "βραβεύω",
+        "form": "βραβεύετε",
+        "tense": "present",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "2sg",
+        "number": "pl"
+      },
+      {
+        "lemma": "βραβεύω",
+        "form": "βραβεύουσι",
+        "tense": "present",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "3sg",
+        "number": "pl"
+      },
+      {
+        "lemma": "βραβεύω",
+        "form": "βραβεύουσιν",
+        "tense": "present",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "3sg",
+        "number": "pl"
+      },
+      {
+        "lemma": "βραβεύω",
+        "form": "βραβεύωμεν",
+        "tense": "present",
+        "voice": "active",
+        "mood": "subjunctive",
+        "person": "1sg",
+        "number": "pl"
+      },
+      {
+        "lemma": "βραβεύω",
+        "form": "βραβεύητε",
+        "tense": "present",
+        "voice": "active",
+        "mood": "subjunctive",
+        "person": "2sg",
+        "number": "pl"
+      },
+      {
+        "lemma": "βραβεύω",
+        "form": "βραβεύωσι",
+        "tense": "present",
+        "voice": "active",
+        "mood": "subjunctive",
+        "person": "3sg",
+        "number": "pl"
+      },
+      {
+        "lemma": "βραβεύω",
+        "form": "βραβεύωσιν",
+        "tense": "present",
+        "voice": "active",
+        "mood": "subjunctive",
+        "person": "3sg",
+        "number": "pl"
+      }
+    ],
+    "quarantinedForeignTemplate": [
+      {
+        "lemma": "βραβεύω",
+        "form": "βουλεῦον",
+        "tense": "present",
+        "voice": "active",
+        "gender": "neut"
+      },
+      {
+        "lemma": "βραβεύω",
+        "form": "βουλεῦσον",
+        "tense": "future",
+        "voice": "active",
+        "gender": "neut"
+      },
+      {
+        "lemma": "βραβεύω",
+        "form": "βουλεῦσαν",
+        "tense": "aorist",
+        "voice": "active",
+        "gender": "neut"
+      },
+      {
+        "lemma": "ξηραίνω",
+        "form": "σημαῖνον",
+        "tense": "present",
+        "voice": "active",
+        "gender": "neut"
+      },
+      {
+        "lemma": "αἰτέω",
+        "form": "ποίει",
+        "tense": "present",
+        "voice": "active",
+        "mood": "imperative",
+        "person": "2sg",
+        "number": "sg"
+      },
+      {
+        "lemma": "αἰτέω",
+        "form": "ποίεε",
+        "tense": "imperfect",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "3sg",
+        "number": "sg"
+      },
+      {
+        "lemma": "αἰτέω",
+        "form": "ποιείτω",
+        "tense": "present",
+        "voice": "active",
+        "mood": "imperative",
+        "person": "3sg",
+        "number": "sg"
+      },
+      {
+        "lemma": "αἰτέω",
+        "form": "ποιούντων",
+        "tense": "present",
+        "voice": "active",
+        "mood": "imperative",
+        "person": "3sg",
+        "number": "pl"
+      }
+    ],
+    "correctedFutureMood": [
+      {
+        "lemma": "εἴσομαι",
+        "form": "εἴσομαι",
+        "tense": "future",
+        "voice": "middle",
+        "mood": "subjunctive",
+        "person": "1sg",
+        "number": "sg"
+      },
+      {
+        "lemma": "εἴσομαι",
+        "form": "εἴσῃ",
+        "tense": "future",
+        "voice": "middle",
+        "mood": "subjunctive",
+        "person": "2sg",
+        "number": "sg"
+      },
+      {
+        "lemma": "εἴσομαι",
+        "form": "εἴσεαι",
+        "tense": "future",
+        "voice": "middle",
+        "mood": "subjunctive",
+        "person": "2sg",
+        "number": "sg"
+      },
+      {
+        "lemma": "εἴσομαι",
+        "form": "εἴσεται",
+        "tense": "future",
+        "voice": "middle",
+        "mood": "subjunctive",
+        "person": "3sg",
+        "number": "sg"
+      },
+      {
+        "lemma": "εἴσομαι",
+        "form": "εἰσόμεθα",
+        "tense": "future",
+        "voice": "middle",
+        "mood": "subjunctive",
+        "person": "1pl",
+        "number": "pl"
+      },
+      {
+        "lemma": "εἴσομαι",
+        "form": "εἰσόμεσθα",
+        "tense": "future",
+        "voice": "middle",
+        "mood": "subjunctive",
+        "person": "1pl",
+        "number": "pl"
+      }
+    ],
+    "correctedAlias": [
+      {
+        "lemma": "ζάω",
+        "form": "ζάω",
+        "tense": "present",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "1sg",
+        "number": "sg"
+      },
+      {
+        "lemma": "ζάω",
+        "form": "ἔζησα",
+        "tense": "aorist",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "1sg",
+        "number": "sg"
+      },
+      {
+        "lemma": "ζάω",
+        "form": "ἐβίωσα",
+        "tense": "aorist",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "1sg",
+        "number": "sg"
+      },
+      {
+        "lemma": "ζάω",
+        "form": "βιώσομαι",
+        "tense": "future",
+        "voice": "middle",
+        "mood": "indicative",
+        "person": "1sg",
+        "number": "sg"
+      },
+      {
+        "lemma": "ζάω",
+        "form": "βεβίωκα",
+        "tense": "perfect",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "1sg",
+        "number": "sg"
+      },
+      {
+        "lemma": "ζῶ",
+        "form": "ζῶ",
+        "tense": "present",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "1sg",
+        "number": "sg"
+      },
+      {
+        "lemma": "ζῶ",
+        "form": "ζῇς",
+        "tense": "present",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "2sg",
+        "number": "sg"
+      },
+      {
+        "lemma": "ζῶ",
+        "form": "ζῇ",
+        "tense": "present",
+        "voice": "active",
+        "mood": "indicative",
+        "person": "3sg",
+        "number": "sg"
+      }
+    ],
+    "quarantinedAnnotation": [
+      {
+        "lemma": "στέρομαι",
+        "form": "Doric: σταρέστω",
+        "tense": "present",
+        "voice": "middle",
+        "mood": "imperative",
+        "person": "3sg",
+        "number": "sg"
+      }
+    ],
+    "completedByTriplet": [
+      {
+        "lemma": "δίδωμι",
+        "form": "δοῦσᾰ",
+        "tense": "aorist",
+        "voice": "active",
+        "mood": "participle",
+        "gender": "fem"
+      },
+      {
+        "lemma": "δίδωμι",
+        "form": "δῐδούς",
+        "tense": "present",
+        "voice": "active",
+        "mood": "participle",
+        "gender": "masc"
+      },
+      {
+        "lemma": "δίδωμι",
+        "form": "δῐδόμενος",
+        "tense": "present",
+        "voice": "middle/passive",
+        "mood": "participle",
+        "gender": "masc"
+      },
+      {
+        "lemma": "δίδωμι",
+        "form": "δῐδοῦσᾰ",
+        "tense": "present",
+        "voice": "active",
+        "mood": "participle",
+        "gender": "fem"
+      },
+      {
+        "lemma": "δίδωμι",
+        "form": "δῐδομένη",
+        "tense": "present",
+        "voice": "middle/passive",
+        "mood": "participle",
+        "gender": "fem"
+      },
+      {
+        "lemma": "δίδωμι",
+        "form": "δῐδόν",
+        "tense": "present",
+        "voice": "active",
+        "mood": "participle",
+        "gender": "neut"
+      },
+      {
+        "lemma": "δίδωμι",
+        "form": "δῐδόμενον",
+        "tense": "present",
+        "voice": "middle/passive",
+        "mood": "participle",
+        "gender": "neut"
+      },
+      {
+        "lemma": "δίδωμι",
+        "form": "δώσων",
+        "tense": "future",
+        "voice": "active",
+        "mood": "participle",
+        "gender": "masc"
+      }
+    ],
+    "completedByDuplicate": [
+      {
+        "lemma": "ἀφικνέομαι",
+        "form": "ἀφικνούμενος",
+        "tense": "present",
+        "voice": "middle",
+        "mood": "participle",
+        "gender": "masc"
+      },
+      {
+        "lemma": "ἀφικνέομαι",
+        "form": "ἀφικνουμένη",
+        "tense": "present",
+        "voice": "middle",
+        "mood": "participle",
+        "gender": "fem"
+      },
+      {
+        "lemma": "ἀφικνέομαι",
+        "form": "ἀφικνούμενον",
+        "tense": "present",
+        "voice": "middle",
+        "mood": "participle",
+        "gender": "neut"
+      },
+      {
+        "lemma": "ἀφικνέομαι",
+        "form": "ἀφικόμενος",
+        "tense": "aorist",
+        "voice": "middle",
+        "mood": "participle",
+        "gender": "masc"
+      },
+      {
+        "lemma": "ἀφικνέομαι",
+        "form": "ἀφικομένη",
+        "tense": "aorist",
+        "voice": "middle",
+        "mood": "participle",
+        "gender": "fem"
+      },
+      {
+        "lemma": "ἀφικνέομαι",
+        "form": "ἀφικόμενον",
+        "tense": "aorist",
+        "voice": "middle",
+        "mood": "participle",
+        "gender": "neut"
+      },
+      {
+        "lemma": "ψεύδομαι",
+        "form": "ψευδόμενος",
+        "tense": "present",
+        "voice": "middle/passive",
+        "mood": "participle",
+        "gender": "masc"
+      },
+      {
+        "lemma": "ψεύδομαι",
+        "form": "ψευδομένη",
+        "tense": "present",
+        "voice": "middle/passive",
+        "mood": "participle",
+        "gender": "fem"
+      }
+    ],
+    "correctedParticipleNumber": [
+      {
+        "lemma": "τύπτω",
+        "form": "τετυμμένος",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "gender": "masc",
+        "number": "pl"
+      },
+      {
+        "lemma": "τύπτω",
+        "form": "τετυπτημένος",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "gender": "masc",
+        "number": "pl"
+      },
+      {
+        "lemma": "τύπτω",
+        "form": "τετυμμένη",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "gender": "fem",
+        "number": "pl"
+      },
+      {
+        "lemma": "τύπτω",
+        "form": "τετυπτημένη",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "gender": "fem",
+        "number": "pl"
+      },
+      {
+        "lemma": "τύπτω",
+        "form": "τετυμμένον",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "gender": "neut",
+        "number": "pl"
+      },
+      {
+        "lemma": "τύπτω",
+        "form": "τετυπτημένον",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "gender": "neut",
+        "number": "pl"
+      },
+      {
+        "lemma": "τύπτω",
+        "form": "τετυμμένος",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "gender": "masc",
+        "number": "pl"
+      },
+      {
+        "lemma": "τύπτω",
+        "form": "τετυπτημένος",
+        "tense": "perfect",
+        "voice": "middle/passive",
+        "gender": "masc",
+        "number": "pl"
+      }
+    ],
+    "schoolSlotsAdded": [
+      {
+        "lemma": "λύω",
+        "form": "λύων",
+        "tense": "present",
+        "voice": "active",
+        "mood": "participle",
+        "gender": "masc",
+        "number": "sg",
+        "case": "nom"
+      },
+      {
+        "lemma": "λύω",
+        "form": "λύοντος",
+        "tense": "present",
+        "voice": "active",
+        "mood": "participle",
+        "gender": "masc",
+        "number": "sg",
+        "case": "gen"
+      },
+      {
+        "lemma": "λύω",
+        "form": "λύοντι",
+        "tense": "present",
+        "voice": "active",
+        "mood": "participle",
+        "gender": "masc",
+        "number": "sg",
+        "case": "dat"
+      },
+      {
+        "lemma": "λύω",
+        "form": "λύοντα",
+        "tense": "present",
+        "voice": "active",
+        "mood": "participle",
+        "gender": "masc",
+        "number": "sg",
+        "case": "acc"
+      },
+      {
+        "lemma": "λύω",
+        "form": "λύων",
+        "tense": "present",
+        "voice": "active",
+        "mood": "participle",
+        "gender": "masc",
+        "number": "sg",
+        "case": "voc"
+      },
+      {
+        "lemma": "λύω",
+        "form": "λύουσα",
+        "tense": "present",
+        "voice": "active",
+        "mood": "participle",
+        "gender": "fem",
+        "number": "sg",
+        "case": "nom"
+      },
+      {
+        "lemma": "λύω",
+        "form": "λυούσης",
+        "tense": "present",
+        "voice": "active",
+        "mood": "participle",
+        "gender": "fem",
+        "number": "sg",
+        "case": "gen"
+      },
+      {
+        "lemma": "λύω",
+        "form": "λυούσῃ",
+        "tense": "present",
+        "voice": "active",
+        "mood": "participle",
+        "gender": "fem",
+        "number": "sg",
+        "case": "dat"
+      }
+    ]
+  }
+}
